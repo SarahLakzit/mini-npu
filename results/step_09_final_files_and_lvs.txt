@@ -1,0 +1,41 @@
+=== Final files and bytes ===
+def/mini_npu_top.def	19687946
+gds/mini_npu_top.gds	32940610
+json_h/mini_npu_top.h.json	1689320
+klayout_gds/mini_npu_top.klayout.gds	16786774
+lef/mini_npu_top.lef	64560
+lib/max_ff_n40C_1v95/mini_npu_top__max_ff_n40C_1v95.lib	223629
+lib/max_ss_100C_1v60/mini_npu_top__max_ss_100C_1v60.lib	224300
+lib/max_tt_025C_1v80/mini_npu_top__max_tt_025C_1v80.lib	223631
+lib/min_ff_n40C_1v95/mini_npu_top__min_ff_n40C_1v95.lib	223624
+lib/min_ss_100C_1v60/mini_npu_top__min_ss_100C_1v60.lib	224298
+lib/min_tt_025C_1v80/mini_npu_top__min_tt_025C_1v80.lib	223631
+lib/nom_ff_n40C_1v95/mini_npu_top__nom_ff_n40C_1v95.lib	223626
+lib/nom_ss_100C_1v60/mini_npu_top__nom_ss_100C_1v60.lib	224301
+lib/nom_tt_025C_1v80/mini_npu_top__nom_tt_025C_1v80.lib	223631
+mag/mini_npu_top.mag	36528553
+mag_gds/mini_npu_top.magic.gds	32940610
+metrics.csv	15589
+metrics.json	17549
+nl/mini_npu_top.nl.v	4358648
+odb/mini_npu_top.odb	40927585
+pnl/mini_npu_top.pnl.v	8263998
+render/mini_npu_top.png	58371
+sdc/mini_npu_top.sdc	51372
+sdf/max_ff_n40C_1v95/mini_npu_top__max_ff_n40C_1v95.sdf	9416176
+sdf/max_ss_100C_1v60/mini_npu_top__max_ss_100C_1v60.sdf	9415798
+sdf/max_tt_025C_1v80/mini_npu_top__max_tt_025C_1v80.sdf	9415816
+sdf/min_ff_n40C_1v95/mini_npu_top__min_ff_n40C_1v95.sdf	9416106
+sdf/min_ss_100C_1v60/mini_npu_top__min_ss_100C_1v60.sdf	9414578
+sdf/min_tt_025C_1v80/mini_npu_top__min_tt_025C_1v80.sdf	9415376
+sdf/nom_ff_n40C_1v95/mini_npu_top__nom_ff_n40C_1v95.sdf	9416136
+sdf/nom_ss_100C_1v60/mini_npu_top__nom_ss_100C_1v60.sdf	9415818
+sdf/nom_tt_025C_1v80/mini_npu_top__nom_tt_025C_1v80.sdf	9415816
+spef/max/mini_npu_top.max.spef	22130655
+spef/min/mini_npu_top.min.spef	20705974
+spef/nom/mini_npu_top.nom.spef	20998384
+spice/mini_npu_top.spice	4599644
+vh/mini_npu_top.vh	632
+=== Netgen LVS conclusion ===
+1729:Final result: 
+1730:Circuits match uniquely.

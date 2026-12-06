@@ -1,0 +1,35 @@
+Final PDF visual QA record
+==========================
+
+Artifact: docs/final_report.pdf
+Final page count: 13
+Final file size: 133,384 bytes
+Renderer inspection status: success
+Automatic renderer warnings: 0
+
+Visual inspection performed:
+- Full contact sheet reviewed after the first and final builds.
+- Cover, both contents pages, dense report/table pages, physical-results table,
+  layout rendering, cloud/repository sections, and final appendix reviewed.
+- Low-ink pages 2 and 3 were opened individually and confirmed to be the two
+  contents pages, not blank or missing-content pages.
+- The layout rendering and its cautionary caption were confirmed visible.
+- Unicode symbols and code text were checked for broken glyphs.
+- Tables and code blocks were checked for clipping and overflow.
+
+Issues found and repaired in the documentation builder only:
+1. Cover metadata initially ran together on one paragraph. It was separated
+   into centered, readable lines.
+2. The table of contents initially listed its own "Contents" heading. That
+   self-entry was removed.
+3. "9.2 Layout rendering" was initially orphaned at the bottom of page 10
+   while its image moved to page 11. A deliberate page break now keeps the
+   heading with the rendering.
+
+Final visual result: PASS. No blank pages, clipping, overlap, broken glyphs,
+or orphaned layout-rendering heading remain in the inspected final build.
+Whitespace at the end of page 10 is intentional because Section 9.2 starts on
+the next page with its image.
+
+No accepted result, RTL file, workload, golden model, vector, expected answer,
+or physical evidence was changed during PDF repair.

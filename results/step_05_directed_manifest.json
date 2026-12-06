@@ -1,0 +1,210 @@
+[
+  {
+    "name": "conventional_2x3_by_3x2",
+    "M": 2,
+    "K": 3,
+    "N": 2,
+    "seed": null,
+    "categories": [
+      "original_step2_vector_INT8_compatible"
+    ]
+  },
+  {
+    "name": "k_equals_one",
+    "M": 2,
+    "K": 1,
+    "N": 3,
+    "seed": null,
+    "categories": [
+      "original_step2_vector_INT8_compatible"
+    ]
+  },
+  {
+    "name": "non_square_3x2_by_2x4",
+    "M": 3,
+    "K": 2,
+    "N": 4,
+    "seed": null,
+    "categories": [
+      "original_step2_vector_INT8_compatible"
+    ]
+  },
+  {
+    "name": "zero_and_negative_values",
+    "M": 2,
+    "K": 3,
+    "N": 2,
+    "seed": null,
+    "categories": [
+      "original_step2_vector_INT8_compatible"
+    ]
+  },
+  {
+    "name": "k5_two_tiles",
+    "M": 2,
+    "K": 5,
+    "N": 3,
+    "seed": null,
+    "categories": [
+      "step4_K5_two_tiles",
+      "multiple_K_tiles"
+    ]
+  },
+  {
+    "name": "full_k_accumulation_int8",
+    "M": 1,
+    "K": 4,
+    "N": 1,
+    "seed": null,
+    "categories": [
+      "INT8_compatible_full_accumulation"
+    ]
+  },
+  {
+    "name": "all_dims_smaller",
+    "M": 2,
+    "K": 2,
+    "N": 2,
+    "seed": 1410156831,
+    "categories": [
+      "M_N_K_smaller_than_tile"
+    ]
+  },
+  {
+    "name": "all_dims_equal",
+    "M": 4,
+    "K": 4,
+    "N": 4,
+    "seed": 911320333,
+    "categories": [
+      "M_N_K_equal_to_tile"
+    ]
+  },
+  {
+    "name": "all_dims_larger",
+    "M": 5,
+    "K": 5,
+    "N": 5,
+    "seed": 2437941743,
+    "categories": [
+      "M_N_K_larger_than_tile",
+      "combined_M_N_K_padding"
+    ]
+  },
+  {
+    "name": "multiple_m_tiles",
+    "M": 9,
+    "K": 3,
+    "N": 2,
+    "seed": 1553796672,
+    "categories": [
+      "multiple_M_tiles"
+    ]
+  },
+  {
+    "name": "multiple_n_tiles",
+    "M": 2,
+    "K": 3,
+    "N": 11,
+    "seed": 1558599403,
+    "categories": [
+      "multiple_N_tiles"
+    ]
+  },
+  {
+    "name": "multiple_k_tiles",
+    "M": 2,
+    "K": 13,
+    "N": 3,
+    "seed": 2736188956,
+    "categories": [
+      "multiple_K_tiles"
+    ]
+  },
+  {
+    "name": "combined_edges",
+    "M": 5,
+    "K": 9,
+    "N": 7,
+    "seed": 3902037603,
+    "categories": [
+      "combined_M_N_K_padding"
+    ]
+  },
+  {
+    "name": "decode_m1",
+    "M": 1,
+    "K": 7,
+    "N": 5,
+    "seed": 2846957864,
+    "categories": [
+      "M1_decode_like"
+    ]
+  },
+  {
+    "name": "decode_n1",
+    "M": 5,
+    "K": 7,
+    "N": 1,
+    "seed": 2678398905,
+    "categories": [
+      "N1_decode_like"
+    ]
+  },
+  {
+    "name": "decode_m1_n1",
+    "M": 1,
+    "K": 9,
+    "N": 1,
+    "seed": 225117070,
+    "categories": [
+      "M1_decode_like",
+      "N1_decode_like"
+    ]
+  },
+  {
+    "name": "int8_extremes",
+    "M": 4,
+    "K": 4,
+    "N": 4,
+    "seed": null,
+    "categories": [
+      "INT8_extremes_minus128_127",
+      "mixed_signs"
+    ]
+  },
+  {
+    "name": "mixed_signs",
+    "M": 3,
+    "K": 5,
+    "N": 6,
+    "seed": 4096868072,
+    "categories": [
+      "negative_products",
+      "mixed_signs"
+    ]
+  },
+  {
+    "name": "max_selected_k_bound",
+    "M": 1,
+    "K": 2560,
+    "N": 1,
+    "seed": null,
+    "categories": [
+      "K2560_selected_accumulation_bound",
+      "M1_N1_decode_like"
+    ]
+  },
+  {
+    "name": "rectangular_no_padding",
+    "M": 8,
+    "K": 4,
+    "N": 8,
+    "seed": 1433756934,
+    "categories": [
+      "multiple_M_tiles",
+      "multiple_N_tiles",
+      "no_padding"
+    ]
+  }
+]

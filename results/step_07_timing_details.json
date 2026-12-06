@@ -1,0 +1,3203 @@
+{
+  "status": "PASS",
+  "configuration": {
+    "R": 4,
+    "C": 4,
+    "T_K": 4
+  },
+  "measurement": "operation_cycles_after_start",
+  "endpoint": "final out_valid && out_ready && out_last rising-edge handshake",
+  "done_rule": "done visible immediately after the same edge and exactly one cycle",
+  "selected_case": null,
+  "case_count": 32,
+  "directed_cases": 12,
+  "randomized_cases": 20,
+  "exact_cycle_matches": 32,
+  "exact_outputs_checked": 406,
+  "cases": [
+    {
+      "name": "one_tile_full_4x4x4",
+      "M": 4,
+      "K": 4,
+      "N": 4,
+      "seed": 1092519083,
+      "stall_seed": null,
+      "predicted_cycles": 43,
+      "observed_cycles": 43,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 16,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 17
+      },
+      "observed_state_cycles": {
+        "LOAD": 16,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 17
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 0,
+          "s_B": 0
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 0,
+          "s_B": 0
+        }
+      ],
+      "predicted_output_backpressure": [
+        0
+      ],
+      "observed_output_backpressure": [
+        0
+      ],
+      "final_output_handshake_cycle": 43,
+      "done_visible_cycle": 43,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 16,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -4283,
+          23973,
+          32568,
+          3172
+        ],
+        [
+          -6813,
+          29545,
+          17305,
+          12940
+        ],
+        [
+          484,
+          1780,
+          -404,
+          -9049
+        ],
+        [
+          -3755,
+          5527,
+          -10921,
+          18768
+        ]
+      ],
+      "actual_output": [
+        -4283,
+        23973,
+        32568,
+        3172,
+        -6813,
+        29545,
+        17305,
+        12940,
+        484,
+        1780,
+        -404,
+        -9049,
+        -3755,
+        5527,
+        -10921,
+        18768
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "one_tile_padded_1x1x1",
+      "M": 1,
+      "K": 1,
+      "N": 1,
+      "seed": 1373804136,
+      "stall_seed": null,
+      "predicted_cycles": 28,
+      "observed_cycles": 28,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 16,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 2
+      },
+      "observed_state_cycles": {
+        "LOAD": 16,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 2
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 0,
+          "s_B": 0
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 0,
+          "s_B": 0
+        }
+      ],
+      "predicted_output_backpressure": [
+        0
+      ],
+      "observed_output_backpressure": [
+        0
+      ],
+      "final_output_handshake_cycle": 28,
+      "done_visible_cycle": 28,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 1,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          468
+        ]
+      ],
+      "actual_output": [
+        468
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "two_k_tiles_k5",
+      "M": 2,
+      "K": 5,
+      "N": 3,
+      "seed": 4099570507,
+      "stall_seed": null,
+      "predicted_cycles": 59,
+      "observed_cycles": 59,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 32,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 7
+      },
+      "observed_state_cycles": {
+        "LOAD": 32,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 7
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        }
+      ],
+      "predicted_output_backpressure": [
+        0
+      ],
+      "observed_output_backpressure": [
+        0
+      ],
+      "final_output_handshake_cycle": 59,
+      "done_visible_cycle": 59,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 6,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -16164,
+          13644,
+          10776
+        ],
+        [
+          -8393,
+          17137,
+          -8471
+        ]
+      ],
+      "actual_output": [
+        -16164,
+        13644,
+        10776,
+        -8393,
+        17137,
+        -8471
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "multiple_m_n_8x4x8",
+      "M": 8,
+      "K": 4,
+      "N": 8,
+      "seed": 15759868,
+      "stall_seed": null,
+      "predicted_cycles": 172,
+      "observed_cycles": 172,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 64,
+        "EXECUTE": 28,
+        "DRAIN": 12,
+        "WRITEBACK": 68
+      },
+      "observed_state_cycles": {
+        "LOAD": 64,
+        "EXECUTE": 28,
+        "DRAIN": 12,
+        "WRITEBACK": 68
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        }
+      ],
+      "predicted_output_backpressure": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "observed_output_backpressure": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_output_handshake_cycle": 172,
+      "done_visible_cycle": 172,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 64,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -87,
+          -1806,
+          11,
+          99,
+          -2218,
+          -111,
+          138,
+          -2302
+        ],
+        [
+          14500,
+          3597,
+          -9010,
+          -7758,
+          6606,
+          -974,
+          -6744,
+          -830
+        ],
+        [
+          614,
+          3049,
+          -6674,
+          -9820,
+          1404,
+          70,
+          -10184,
+          -5740
+        ],
+        [
+          -1331,
+          3056,
+          -6756,
+          -10685,
+          589,
+          197,
+          -11257,
+          -6949
+        ],
+        [
+          -994,
+          9857,
+          -12736,
+          -2072,
+          -10274,
+          -9648,
+          1412,
+          -16830
+        ],
+        [
+          13868,
+          -9998,
+          2461,
+          4424,
+          -597,
+          1432,
+          4957,
+          1733
+        ],
+        [
+          -18470,
+          1114,
+          3937,
+          -7038,
+          789,
+          4618,
+          -10249,
+          -21
+        ],
+        [
+          -34615,
+          -8452,
+          28292,
+          4193,
+          10223,
+          16384,
+          -4062,
+          25569
+        ]
+      ],
+      "actual_output": [
+        -87,
+        -1806,
+        11,
+        99,
+        -2218,
+        -111,
+        138,
+        -2302,
+        14500,
+        3597,
+        -9010,
+        -7758,
+        6606,
+        -974,
+        -6744,
+        -830,
+        614,
+        3049,
+        -6674,
+        -9820,
+        1404,
+        70,
+        -10184,
+        -5740,
+        -1331,
+        3056,
+        -6756,
+        -10685,
+        589,
+        197,
+        -11257,
+        -6949,
+        -994,
+        9857,
+        -12736,
+        -2072,
+        -10274,
+        -9648,
+        1412,
+        -16830,
+        13868,
+        -9998,
+        2461,
+        4424,
+        -597,
+        1432,
+        4957,
+        1733,
+        -18470,
+        1114,
+        3937,
+        -7038,
+        789,
+        4618,
+        -10249,
+        -21,
+        -34615,
+        -8452,
+        28292,
+        4193,
+        10223,
+        16384,
+        -4062,
+        25569
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "combined_edges_5x5x5",
+      "M": 5,
+      "K": 5,
+      "N": 5,
+      "seed": 366651872,
+      "stall_seed": null,
+      "predicted_cycles": 237,
+      "observed_cycles": 237,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 128,
+        "EXECUTE": 56,
+        "DRAIN": 24,
+        "WRITEBACK": 29
+      },
+      "observed_state_cycles": {
+        "LOAD": 128,
+        "EXECUTE": 56,
+        "DRAIN": 24,
+        "WRITEBACK": 29
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        },
+        {
+          "s_A": 0,
+          "s_B": 0
+        }
+      ],
+      "predicted_output_backpressure": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "observed_output_backpressure": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_output_handshake_cycle": 237,
+      "done_visible_cycle": 237,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 25,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -27187,
+          88,
+          5507,
+          -19770,
+          -2358
+        ],
+        [
+          4775,
+          18133,
+          -11078,
+          11537,
+          -647
+        ],
+        [
+          -10312,
+          -7138,
+          13302,
+          8943,
+          -17410
+        ],
+        [
+          -3686,
+          -19534,
+          7452,
+          -17779,
+          32332
+        ],
+        [
+          -10732,
+          11367,
+          6821,
+          1706,
+          3008
+        ]
+      ],
+      "actual_output": [
+        -27187,
+        88,
+        5507,
+        -19770,
+        -2358,
+        4775,
+        18133,
+        -11078,
+        11537,
+        -647,
+        -10312,
+        -7138,
+        13302,
+        8943,
+        -17410,
+        -3686,
+        -19534,
+        7452,
+        -17779,
+        32332,
+        -10732,
+        11367,
+        6821,
+        1706,
+        3008
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "a_only_valid_gaps",
+      "M": 4,
+      "K": 4,
+      "N": 4,
+      "seed": 2809317418,
+      "stall_seed": null,
+      "predicted_cycles": 46,
+      "observed_cycles": 46,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 19,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 17
+      },
+      "observed_state_cycles": {
+        "LOAD": 19,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 17
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 3,
+          "s_B": 0
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 3,
+          "s_B": 0
+        }
+      ],
+      "predicted_output_backpressure": [
+        0
+      ],
+      "observed_output_backpressure": [
+        0
+      ],
+      "final_output_handshake_cycle": 46,
+      "done_visible_cycle": 46,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 16,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -3776,
+          4441,
+          1617,
+          7873
+        ],
+        [
+          4428,
+          -3648,
+          -3826,
+          -3419
+        ],
+        [
+          -7719,
+          21846,
+          18972,
+          -117
+        ],
+        [
+          11101,
+          -9527,
+          -11127,
+          -4736
+        ]
+      ],
+      "actual_output": [
+        -3776,
+        4441,
+        1617,
+        7873,
+        4428,
+        -3648,
+        -3826,
+        -3419,
+        -7719,
+        21846,
+        18972,
+        -117,
+        11101,
+        -9527,
+        -11127,
+        -4736
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "b_only_valid_gaps",
+      "M": 4,
+      "K": 4,
+      "N": 4,
+      "seed": 4039344849,
+      "stall_seed": null,
+      "predicted_cycles": 48,
+      "observed_cycles": 48,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 21,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 17
+      },
+      "observed_state_cycles": {
+        "LOAD": 21,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 17
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 0,
+          "s_B": 5
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 0,
+          "s_B": 5
+        }
+      ],
+      "predicted_output_backpressure": [
+        0
+      ],
+      "observed_output_backpressure": [
+        0
+      ],
+      "final_output_handshake_cycle": 48,
+      "done_visible_cycle": 48,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 16,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          11605,
+          12882,
+          -8967,
+          -14573
+        ],
+        [
+          -9390,
+          -15033,
+          -10912,
+          -23485
+        ],
+        [
+          -14011,
+          -9932,
+          18161,
+          16096
+        ],
+        [
+          -17023,
+          -18968,
+          11365,
+          15597
+        ]
+      ],
+      "actual_output": [
+        11605,
+        12882,
+        -8967,
+        -14573,
+        -9390,
+        -15033,
+        -10912,
+        -23485,
+        -14011,
+        -9932,
+        18161,
+        16096,
+        -17023,
+        -18968,
+        11365,
+        15597
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "independent_ab_valid_gaps",
+      "M": 4,
+      "K": 4,
+      "N": 4,
+      "seed": 3381112306,
+      "stall_seed": null,
+      "predicted_cycles": 48,
+      "observed_cycles": 48,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 21,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 17
+      },
+      "observed_state_cycles": {
+        "LOAD": 21,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 17
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 3,
+          "s_B": 5
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 3,
+          "s_B": 5
+        }
+      ],
+      "predicted_output_backpressure": [
+        0
+      ],
+      "observed_output_backpressure": [
+        0
+      ],
+      "final_output_handshake_cycle": 48,
+      "done_visible_cycle": 48,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 16,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          85,
+          85,
+          -170,
+          1020
+        ],
+        [
+          6572,
+          2662,
+          4064,
+          -4444
+        ],
+        [
+          1039,
+          625,
+          372,
+          1318
+        ],
+        [
+          -3709,
+          3927,
+          3993,
+          -921
+        ]
+      ],
+      "actual_output": [
+        85,
+        85,
+        -170,
+        1020,
+        6572,
+        2662,
+        4064,
+        -4444,
+        1039,
+        625,
+        372,
+        1318,
+        -3709,
+        3927,
+        3993,
+        -921
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "multi_k_independent_stalls",
+      "M": 2,
+      "K": 5,
+      "N": 3,
+      "seed": 1561367317,
+      "stall_seed": null,
+      "predicted_cycles": 66,
+      "observed_cycles": 66,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 39,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 7
+      },
+      "observed_state_cycles": {
+        "LOAD": 39,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 7
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 3,
+          "s_B": 5
+        },
+        {
+          "s_A": 2,
+          "s_B": 0
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 3,
+          "s_B": 5
+        },
+        {
+          "s_A": 2,
+          "s_B": 0
+        }
+      ],
+      "predicted_output_backpressure": [
+        0
+      ],
+      "observed_output_backpressure": [
+        0
+      ],
+      "final_output_handshake_cycle": 66,
+      "done_visible_cycle": 66,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 6,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -15454,
+          -2525,
+          14199
+        ],
+        [
+          10853,
+          6370,
+          14750
+        ]
+      ],
+      "actual_output": [
+        -15454,
+        -2525,
+        14199,
+        10853,
+        6370,
+        14750
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "first_and_last_output_stalls",
+      "M": 4,
+      "K": 4,
+      "N": 4,
+      "seed": 2913647431,
+      "stall_seed": null,
+      "predicted_cycles": 48,
+      "observed_cycles": 48,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 16,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 22
+      },
+      "observed_state_cycles": {
+        "LOAD": 16,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 22
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 0,
+          "s_B": 0
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 0,
+          "s_B": 0
+        }
+      ],
+      "predicted_output_backpressure": [
+        5
+      ],
+      "observed_output_backpressure": [
+        5
+      ],
+      "final_output_handshake_cycle": 48,
+      "done_visible_cycle": 48,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 16,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -3481,
+          -16641,
+          18255,
+          2185
+        ],
+        [
+          2015,
+          -1675,
+          -4435,
+          -4812
+        ],
+        [
+          -4413,
+          23107,
+          -10710,
+          -12305
+        ],
+        [
+          -4668,
+          9798,
+          144,
+          -13656
+        ]
+      ],
+      "actual_output": [
+        -3481,
+        -16641,
+        18255,
+        2185,
+        2015,
+        -1675,
+        -4435,
+        -4812,
+        -4413,
+        23107,
+        -10710,
+        -12305,
+        -4668,
+        9798,
+        144,
+        -13656
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "short_long_output_stalls",
+      "M": 3,
+      "K": 2,
+      "N": 4,
+      "seed": 4134174276,
+      "stall_seed": null,
+      "predicted_cycles": 87,
+      "observed_cycles": 87,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 16,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 61
+      },
+      "observed_state_cycles": {
+        "LOAD": 16,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 61
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 0,
+          "s_B": 0
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 0,
+          "s_B": 0
+        }
+      ],
+      "predicted_output_backpressure": [
+        48
+      ],
+      "observed_output_backpressure": [
+        48
+      ],
+      "final_output_handshake_cycle": 87,
+      "done_visible_cycle": 87,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 12,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -15091,
+          -336,
+          -15742,
+          475
+        ],
+        [
+          15004,
+          0,
+          15376,
+          -124
+        ],
+        [
+          -288,
+          56,
+          -249,
+          -56
+        ]
+      ],
+      "actual_output": [
+        -15091,
+        -336,
+        -15742,
+        475,
+        15004,
+        0,
+        15376,
+        -124,
+        -288,
+        56,
+        -249,
+        -56
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "ready_low_before_valid",
+      "M": 4,
+      "K": 4,
+      "N": 4,
+      "seed": 1747116821,
+      "stall_seed": null,
+      "predicted_cycles": 43,
+      "observed_cycles": 43,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 16,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 17
+      },
+      "observed_state_cycles": {
+        "LOAD": 16,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 17
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 0,
+          "s_B": 0
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 0,
+          "s_B": 0
+        }
+      ],
+      "predicted_output_backpressure": [
+        0
+      ],
+      "observed_output_backpressure": [
+        0
+      ],
+      "final_output_handshake_cycle": 43,
+      "done_visible_cycle": 43,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 16,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -90,
+          -7166,
+          7598,
+          -7238
+        ],
+        [
+          0,
+          4750,
+          -4720,
+          -4349
+        ],
+        [
+          -183,
+          3050,
+          19751,
+          4418
+        ],
+        [
+          -27,
+          -31934,
+          11202,
+          -1992
+        ]
+      ],
+      "actual_output": [
+        -90,
+        -7166,
+        7598,
+        -7238,
+        0,
+        4750,
+        -4720,
+        -4349,
+        -183,
+        3050,
+        19751,
+        4418,
+        -27,
+        -31934,
+        11202,
+        -1992
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "random_00_seed_20261202",
+      "M": 2,
+      "K": 5,
+      "N": 1,
+      "seed": 20261202,
+      "stall_seed": 1801405240,
+      "predicted_cycles": 73,
+      "observed_cycles": 73,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 50,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 3
+      },
+      "observed_state_cycles": {
+        "LOAD": 50,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 3
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 3,
+          "s_B": 7
+        },
+        {
+          "s_A": 10,
+          "s_B": 11
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 3,
+          "s_B": 7
+        },
+        {
+          "s_A": 10,
+          "s_B": 11
+        }
+      ],
+      "predicted_output_backpressure": [
+        0
+      ],
+      "observed_output_backpressure": [
+        0
+      ],
+      "final_output_handshake_cycle": 73,
+      "done_visible_cycle": 73,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 2,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          5493
+        ],
+        [
+          -3580
+        ]
+      ],
+      "actual_output": [
+        5493,
+        -3580
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "random_01_seed_20261203",
+      "M": 2,
+      "K": 1,
+      "N": 2,
+      "seed": 20261203,
+      "stall_seed": 1801405241,
+      "predicted_cycles": 53,
+      "observed_cycles": 53,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 22,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 21
+      },
+      "observed_state_cycles": {
+        "LOAD": 22,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 21
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 5,
+          "s_B": 6
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 5,
+          "s_B": 6
+        }
+      ],
+      "predicted_output_backpressure": [
+        16
+      ],
+      "observed_output_backpressure": [
+        16
+      ],
+      "final_output_handshake_cycle": 53,
+      "done_visible_cycle": 53,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 4,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "actual_output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "random_02_seed_20261204",
+      "M": 4,
+      "K": 1,
+      "N": 3,
+      "seed": 20261204,
+      "stall_seed": 1801405246,
+      "predicted_cycles": 74,
+      "observed_cycles": 74,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 25,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 39
+      },
+      "observed_state_cycles": {
+        "LOAD": 25,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 39
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 9,
+          "s_B": 5
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 9,
+          "s_B": 5
+        }
+      ],
+      "predicted_output_backpressure": [
+        26
+      ],
+      "observed_output_backpressure": [
+        26
+      ],
+      "final_output_handshake_cycle": 74,
+      "done_visible_cycle": 74,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 12,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -14986,
+          -16256,
+          7874
+        ],
+        [
+          118,
+          128,
+          -62
+        ],
+        [
+          2832,
+          3072,
+          -1488
+        ],
+        [
+          118,
+          128,
+          -62
+        ]
+      ],
+      "actual_output": [
+        -14986,
+        -16256,
+        7874,
+        118,
+        128,
+        -62,
+        2832,
+        3072,
+        -1488,
+        118,
+        128,
+        -62
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "random_03_seed_20261205",
+      "M": 1,
+      "K": 7,
+      "N": 5,
+      "seed": 20261205,
+      "stall_seed": 1801405247,
+      "predicted_cycles": 132,
+      "observed_cycles": 132,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 81,
+        "EXECUTE": 28,
+        "DRAIN": 12,
+        "WRITEBACK": 11
+      },
+      "observed_state_cycles": {
+        "LOAD": 81,
+        "EXECUTE": 28,
+        "DRAIN": 12,
+        "WRITEBACK": 11
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 2,
+          "s_B": 1
+        },
+        {
+          "s_A": 6,
+          "s_B": 5
+        },
+        {
+          "s_A": 3,
+          "s_B": 5
+        },
+        {
+          "s_A": 4,
+          "s_B": 3
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 2,
+          "s_B": 1
+        },
+        {
+          "s_A": 6,
+          "s_B": 5
+        },
+        {
+          "s_A": 3,
+          "s_B": 5
+        },
+        {
+          "s_A": 4,
+          "s_B": 3
+        }
+      ],
+      "predicted_output_backpressure": [
+        3,
+        1
+      ],
+      "observed_output_backpressure": [
+        3,
+        1
+      ],
+      "final_output_handshake_cycle": 132,
+      "done_visible_cycle": 132,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 5,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          2567,
+          -5034,
+          5258,
+          -6936,
+          3902
+        ]
+      ],
+      "actual_output": [
+        2567,
+        -5034,
+        5258,
+        -6936,
+        3902
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "random_04_seed_20261206",
+      "M": 5,
+      "K": 2,
+      "N": 3,
+      "seed": 20261206,
+      "stall_seed": 1801405244,
+      "predicted_cycles": 104,
+      "observed_cycles": 104,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 43,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 41
+      },
+      "observed_state_cycles": {
+        "LOAD": 43,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 41
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 6,
+          "s_B": 8
+        },
+        {
+          "s_A": 3,
+          "s_B": 1
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 6,
+          "s_B": 8
+        },
+        {
+          "s_A": 3,
+          "s_B": 1
+        }
+      ],
+      "predicted_output_backpressure": [
+        23,
+        1
+      ],
+      "observed_output_backpressure": [
+        23,
+        1
+      ],
+      "final_output_handshake_cycle": 104,
+      "done_visible_cycle": 104,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 15,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          400,
+          2612,
+          -4924
+        ],
+        [
+          0,
+          -354,
+          33
+        ],
+        [
+          -408,
+          1546,
+          4630
+        ],
+        [
+          -192,
+          4212,
+          1854
+        ],
+        [
+          0,
+          -5192,
+          484
+        ]
+      ],
+      "actual_output": [
+        400,
+        2612,
+        -4924,
+        0,
+        -354,
+        33,
+        -408,
+        1546,
+        4630,
+        -192,
+        4212,
+        1854,
+        0,
+        -5192,
+        484
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "random_05_seed_20261207",
+      "M": 2,
+      "K": 2,
+      "N": 2,
+      "seed": 20261207,
+      "stall_seed": 1801405245,
+      "predicted_cycles": 44,
+      "observed_cycles": 44,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 20,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 14
+      },
+      "observed_state_cycles": {
+        "LOAD": 20,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 14
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 4,
+          "s_B": 4
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 4,
+          "s_B": 4
+        }
+      ],
+      "predicted_output_backpressure": [
+        9
+      ],
+      "observed_output_backpressure": [
+        9
+      ],
+      "final_output_handshake_cycle": 44,
+      "done_visible_cycle": 44,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 4,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -16256,
+          8192
+        ],
+        [
+          4498,
+          -2228
+        ]
+      ],
+      "actual_output": [
+        -16256,
+        8192,
+        4498,
+        -2228
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "random_06_seed_20261208",
+      "M": 5,
+      "K": 3,
+      "N": 1,
+      "seed": 20261208,
+      "stall_seed": 1801405234,
+      "predicted_cycles": 75,
+      "observed_cycles": 75,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 45,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 10
+      },
+      "observed_state_cycles": {
+        "LOAD": 45,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 10
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 2,
+          "s_B": 3
+        },
+        {
+          "s_A": 6,
+          "s_B": 10
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 2,
+          "s_B": 3
+        },
+        {
+          "s_A": 6,
+          "s_B": 10
+        }
+      ],
+      "predicted_output_backpressure": [
+        3,
+        0
+      ],
+      "observed_output_backpressure": [
+        3,
+        0
+      ],
+      "final_output_handshake_cycle": 75,
+      "done_visible_cycle": 75,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 5,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          567
+        ],
+        [
+          -10368
+        ],
+        [
+          -10368
+        ],
+        [
+          -10368
+        ],
+        [
+          10287
+        ]
+      ],
+      "actual_output": [
+        567,
+        -10368,
+        -10368,
+        -10368,
+        10287
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "random_07_seed_20261209",
+      "M": 3,
+      "K": 6,
+      "N": 4,
+      "seed": 20261209,
+      "stall_seed": 1801405235,
+      "predicted_cycles": 88,
+      "observed_cycles": 88,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 48,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 20
+      },
+      "observed_state_cycles": {
+        "LOAD": 48,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 20
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 2,
+          "s_B": 4
+        },
+        {
+          "s_A": 3,
+          "s_B": 12
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 2,
+          "s_B": 4
+        },
+        {
+          "s_A": 3,
+          "s_B": 12
+        }
+      ],
+      "predicted_output_backpressure": [
+        7
+      ],
+      "observed_output_backpressure": [
+        7
+      ],
+      "final_output_handshake_cycle": 88,
+      "done_visible_cycle": 88,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 12,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -13570,
+          11592,
+          15242,
+          -10096
+        ],
+        [
+          -11321,
+          3749,
+          1730,
+          -12202
+        ],
+        [
+          -13394,
+          8772,
+          8912,
+          19886
+        ]
+      ],
+      "actual_output": [
+        -13570,
+        11592,
+        15242,
+        -10096,
+        -11321,
+        3749,
+        1730,
+        -12202,
+        -13394,
+        8772,
+        8912,
+        19886
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "random_08_seed_20261210",
+      "M": 5,
+      "K": 5,
+      "N": 4,
+      "seed": 20261210,
+      "stall_seed": 1801405232,
+      "predicted_cycles": 179,
+      "observed_cycles": 179,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 88,
+        "EXECUTE": 28,
+        "DRAIN": 12,
+        "WRITEBACK": 51
+      },
+      "observed_state_cycles": {
+        "LOAD": 88,
+        "EXECUTE": 28,
+        "DRAIN": 12,
+        "WRITEBACK": 51
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 6,
+          "s_B": 0
+        },
+        {
+          "s_A": 6,
+          "s_B": 5
+        },
+        {
+          "s_A": 7,
+          "s_B": 5
+        },
+        {
+          "s_A": 4,
+          "s_B": 5
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 6,
+          "s_B": 0
+        },
+        {
+          "s_A": 6,
+          "s_B": 5
+        },
+        {
+          "s_A": 7,
+          "s_B": 5
+        },
+        {
+          "s_A": 4,
+          "s_B": 5
+        }
+      ],
+      "predicted_output_backpressure": [
+        22,
+        7
+      ],
+      "observed_output_backpressure": [
+        22,
+        7
+      ],
+      "final_output_handshake_cycle": 179,
+      "done_visible_cycle": 179,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 20,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          4334,
+          -3646,
+          4243,
+          -10895
+        ],
+        [
+          8562,
+          -2770,
+          -852,
+          -16339
+        ],
+        [
+          1960,
+          -8867,
+          1391,
+          6415
+        ],
+        [
+          23888,
+          7651,
+          -3488,
+          -6877
+        ],
+        [
+          -2116,
+          -319,
+          16782,
+          -12776
+        ]
+      ],
+      "actual_output": [
+        4334,
+        -3646,
+        4243,
+        -10895,
+        8562,
+        -2770,
+        -852,
+        -16339,
+        1960,
+        -8867,
+        1391,
+        6415,
+        23888,
+        7651,
+        -3488,
+        -6877,
+        -2116,
+        -319,
+        16782,
+        -12776
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "random_09_seed_20261211",
+      "M": 4,
+      "K": 3,
+      "N": 1,
+      "seed": 20261211,
+      "stall_seed": 1801405233,
+      "predicted_cycles": 40,
+      "observed_cycles": 40,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 20,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 10
+      },
+      "observed_state_cycles": {
+        "LOAD": 20,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 10
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 4,
+          "s_B": 3
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 4,
+          "s_B": 3
+        }
+      ],
+      "predicted_output_backpressure": [
+        5
+      ],
+      "observed_output_backpressure": [
+        5
+      ],
+      "final_output_handshake_cycle": 40,
+      "done_visible_cycle": 40,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 4,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -1245
+        ],
+        [
+          -3237
+        ],
+        [
+          -35
+        ],
+        [
+          -3200
+        ]
+      ],
+      "actual_output": [
+        -1245,
+        -3237,
+        -35,
+        -3200
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "random_10_seed_20261212",
+      "M": 3,
+      "K": 5,
+      "N": 3,
+      "seed": 20261212,
+      "stall_seed": 1801405238,
+      "predicted_cycles": 78,
+      "observed_cycles": 78,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 41,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 17
+      },
+      "observed_state_cycles": {
+        "LOAD": 41,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 17
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 5,
+          "s_B": 4
+        },
+        {
+          "s_A": 4,
+          "s_B": 3
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 5,
+          "s_B": 4
+        },
+        {
+          "s_A": 4,
+          "s_B": 3
+        }
+      ],
+      "predicted_output_backpressure": [
+        7
+      ],
+      "observed_output_backpressure": [
+        7
+      ],
+      "final_output_handshake_cycle": 78,
+      "done_visible_cycle": 78,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 9,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -641,
+          -16383,
+          -27421
+        ],
+        [
+          -16424,
+          -15192,
+          -16777
+        ],
+        [
+          -396,
+          -8258,
+          -2019
+        ]
+      ],
+      "actual_output": [
+        -641,
+        -16383,
+        -27421,
+        -16424,
+        -15192,
+        -16777,
+        -396,
+        -8258,
+        -2019
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "random_11_seed_20261213",
+      "M": 3,
+      "K": 6,
+      "N": 3,
+      "seed": 20261213,
+      "stall_seed": 1801405239,
+      "predicted_cycles": 97,
+      "observed_cycles": 97,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 47,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 30
+      },
+      "observed_state_cycles": {
+        "LOAD": 47,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 30
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 4,
+          "s_B": 2
+        },
+        {
+          "s_A": 3,
+          "s_B": 11
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 4,
+          "s_B": 2
+        },
+        {
+          "s_A": 3,
+          "s_B": 11
+        }
+      ],
+      "predicted_output_backpressure": [
+        20
+      ],
+      "observed_output_backpressure": [
+        20
+      ],
+      "final_output_handshake_cycle": 97,
+      "done_visible_cycle": 97,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 9,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -9925,
+          18048,
+          -10564
+        ],
+        [
+          -3564,
+          -12067,
+          -1499
+        ],
+        [
+          56,
+          -12329,
+          6570
+        ]
+      ],
+      "actual_output": [
+        -9925,
+        18048,
+        -10564,
+        -3564,
+        -12067,
+        -1499,
+        56,
+        -12329,
+        6570
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "random_12_seed_20261214",
+      "M": 1,
+      "K": 5,
+      "N": 3,
+      "seed": 20261214,
+      "stall_seed": 1801405236,
+      "predicted_cycles": 64,
+      "observed_cycles": 64,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 40,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 4
+      },
+      "observed_state_cycles": {
+        "LOAD": 40,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 4
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 2,
+          "s_B": 4
+        },
+        {
+          "s_A": 4,
+          "s_B": 4
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 2,
+          "s_B": 4
+        },
+        {
+          "s_A": 4,
+          "s_B": 4
+        }
+      ],
+      "predicted_output_backpressure": [
+        0
+      ],
+      "observed_output_backpressure": [
+        0
+      ],
+      "final_output_handshake_cycle": 64,
+      "done_visible_cycle": 64,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 3,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -2893,
+          30770,
+          513
+        ]
+      ],
+      "actual_output": [
+        -2893,
+        30770,
+        513
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "random_13_seed_20261215",
+      "M": 3,
+      "K": 2,
+      "N": 4,
+      "seed": 20261215,
+      "stall_seed": 1801405237,
+      "predicted_cycles": 74,
+      "observed_cycles": 74,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 23,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 41
+      },
+      "observed_state_cycles": {
+        "LOAD": 23,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 41
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 4,
+          "s_B": 7
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 4,
+          "s_B": 7
+        }
+      ],
+      "predicted_output_backpressure": [
+        28
+      ],
+      "observed_output_backpressure": [
+        28
+      ],
+      "final_output_handshake_cycle": 74,
+      "done_visible_cycle": 74,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 12,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          1718,
+          -8,
+          3223,
+          -5812
+        ],
+        [
+          -5360,
+          4859,
+          2759,
+          4141
+        ],
+        [
+          -8580,
+          5459,
+          -1731,
+          13341
+        ]
+      ],
+      "actual_output": [
+        1718,
+        -8,
+        3223,
+        -5812,
+        -5360,
+        4859,
+        2759,
+        4141,
+        -8580,
+        5459,
+        -1731,
+        13341
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "random_14_seed_20261216",
+      "M": 1,
+      "K": 8,
+      "N": 2,
+      "seed": 20261216,
+      "stall_seed": 1801405194,
+      "predicted_cycles": 70,
+      "observed_cycles": 70,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 47,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 3
+      },
+      "observed_state_cycles": {
+        "LOAD": 47,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 3
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 10,
+          "s_B": 7
+        },
+        {
+          "s_A": 5,
+          "s_B": 5
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 10,
+          "s_B": 7
+        },
+        {
+          "s_A": 5,
+          "s_B": 5
+        }
+      ],
+      "predicted_output_backpressure": [
+        0
+      ],
+      "observed_output_backpressure": [
+        0
+      ],
+      "final_output_handshake_cycle": 70,
+      "done_visible_cycle": 70,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 2,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -1590,
+          8448
+        ]
+      ],
+      "actual_output": [
+        -1590,
+        8448
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "random_15_seed_20261217",
+      "M": 1,
+      "K": 6,
+      "N": 4,
+      "seed": 20261217,
+      "stall_seed": 1801405195,
+      "predicted_cycles": 86,
+      "observed_cycles": 86,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 48,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 18
+      },
+      "observed_state_cycles": {
+        "LOAD": 48,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 18
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 9,
+          "s_B": 6
+        },
+        {
+          "s_A": 7,
+          "s_B": 1
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 9,
+          "s_B": 6
+        },
+        {
+          "s_A": 7,
+          "s_B": 1
+        }
+      ],
+      "predicted_output_backpressure": [
+        13
+      ],
+      "observed_output_backpressure": [
+        13
+      ],
+      "final_output_handshake_cycle": 86,
+      "done_visible_cycle": 86,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 4,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -13185,
+          1072,
+          12398,
+          15702
+        ]
+      ],
+      "actual_output": [
+        -13185,
+        1072,
+        12398,
+        15702
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "random_16_seed_20261218",
+      "M": 4,
+      "K": 1,
+      "N": 5,
+      "seed": 20261218,
+      "stall_seed": 1801405192,
+      "predicted_cycles": 101,
+      "observed_cycles": 101,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 47,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 34
+      },
+      "observed_state_cycles": {
+        "LOAD": 47,
+        "EXECUTE": 14,
+        "DRAIN": 6,
+        "WRITEBACK": 34
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 4,
+          "s_B": 10
+        },
+        {
+          "s_A": 5,
+          "s_B": 4
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 4,
+          "s_B": 10
+        },
+        {
+          "s_A": 5,
+          "s_B": 4
+        }
+      ],
+      "predicted_output_backpressure": [
+        12,
+        0
+      ],
+      "observed_output_backpressure": [
+        12,
+        0
+      ],
+      "final_output_handshake_cycle": 101,
+      "done_visible_cycle": 101,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 20,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -10624,
+          15360,
+          0,
+          0,
+          -13952
+        ],
+        [
+          8300,
+          -12000,
+          0,
+          0,
+          10900
+        ],
+        [
+          -4233,
+          6120,
+          0,
+          0,
+          -5559
+        ],
+        [
+          83,
+          -120,
+          0,
+          0,
+          109
+        ]
+      ],
+      "actual_output": [
+        -10624,
+        15360,
+        0,
+        0,
+        -13952,
+        8300,
+        -12000,
+        0,
+        0,
+        10900,
+        -4233,
+        6120,
+        0,
+        0,
+        -5559,
+        83,
+        -120,
+        0,
+        0,
+        109
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "random_17_seed_20261219",
+      "M": 5,
+      "K": 6,
+      "N": 5,
+      "seed": 20261219,
+      "stall_seed": 1801405193,
+      "predicted_cycles": 309,
+      "observed_cycles": 309,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 192,
+        "EXECUTE": 56,
+        "DRAIN": 24,
+        "WRITEBACK": 37
+      },
+      "observed_state_cycles": {
+        "LOAD": 192,
+        "EXECUTE": 56,
+        "DRAIN": 24,
+        "WRITEBACK": 37
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 7,
+          "s_B": 7
+        },
+        {
+          "s_A": 4,
+          "s_B": 5
+        },
+        {
+          "s_A": 13,
+          "s_B": 9
+        },
+        {
+          "s_A": 1,
+          "s_B": 8
+        },
+        {
+          "s_A": 8,
+          "s_B": 7
+        },
+        {
+          "s_A": 5,
+          "s_B": 6
+        },
+        {
+          "s_A": 3,
+          "s_B": 4
+        },
+        {
+          "s_A": 13,
+          "s_B": 6
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 7,
+          "s_B": 7
+        },
+        {
+          "s_A": 4,
+          "s_B": 5
+        },
+        {
+          "s_A": 13,
+          "s_B": 9
+        },
+        {
+          "s_A": 1,
+          "s_B": 8
+        },
+        {
+          "s_A": 8,
+          "s_B": 7
+        },
+        {
+          "s_A": 5,
+          "s_B": 6
+        },
+        {
+          "s_A": 3,
+          "s_B": 4
+        },
+        {
+          "s_A": 13,
+          "s_B": 6
+        }
+      ],
+      "predicted_output_backpressure": [
+        5,
+        0,
+        3,
+        0
+      ],
+      "observed_output_backpressure": [
+        5,
+        0,
+        3,
+        0
+      ],
+      "final_output_handshake_cycle": 309,
+      "done_visible_cycle": 309,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 25,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          11718,
+          -1624,
+          -1300,
+          14137,
+          1535
+        ],
+        [
+          12464,
+          20410,
+          -7233,
+          3061,
+          15254
+        ],
+        [
+          9558,
+          6556,
+          -3954,
+          18879,
+          -9733
+        ],
+        [
+          19492,
+          -16267,
+          17849,
+          -1994,
+          -4596
+        ],
+        [
+          17352,
+          -17667,
+          -16344,
+          -20281,
+          13947
+        ]
+      ],
+      "actual_output": [
+        11718,
+        -1624,
+        -1300,
+        14137,
+        1535,
+        12464,
+        20410,
+        -7233,
+        3061,
+        15254,
+        9558,
+        6556,
+        -3954,
+        18879,
+        -9733,
+        19492,
+        -16267,
+        17849,
+        -1994,
+        -4596,
+        17352,
+        -17667,
+        -16344,
+        -20281,
+        13947
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "random_18_seed_20261220",
+      "M": 5,
+      "K": 2,
+      "N": 5,
+      "seed": 20261220,
+      "stall_seed": 1801405198,
+      "predicted_cycles": 200,
+      "observed_cycles": 200,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 79,
+        "EXECUTE": 28,
+        "DRAIN": 12,
+        "WRITEBACK": 81
+      },
+      "observed_state_cycles": {
+        "LOAD": 79,
+        "EXECUTE": 28,
+        "DRAIN": 12,
+        "WRITEBACK": 81
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 1,
+          "s_B": 1
+        },
+        {
+          "s_A": 0,
+          "s_B": 3
+        },
+        {
+          "s_A": 2,
+          "s_B": 5
+        },
+        {
+          "s_A": 6,
+          "s_B": 2
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 1,
+          "s_B": 1
+        },
+        {
+          "s_A": 0,
+          "s_B": 3
+        },
+        {
+          "s_A": 2,
+          "s_B": 5
+        },
+        {
+          "s_A": 6,
+          "s_B": 2
+        }
+      ],
+      "predicted_output_backpressure": [
+        32,
+        6,
+        12,
+        2
+      ],
+      "observed_output_backpressure": [
+        32,
+        6,
+        12,
+        2
+      ],
+      "final_output_handshake_cycle": 200,
+      "done_visible_cycle": 200,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 25,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -2644,
+          2650,
+          2794,
+          -3224,
+          4740
+        ],
+        [
+          13552,
+          -605,
+          -15367,
+          14762,
+          -12100
+        ],
+        [
+          1940,
+          -14772,
+          -1016,
+          4108,
+          -15532
+        ],
+        [
+          -233,
+          137,
+          254,
+          -271,
+          327
+        ],
+        [
+          14327,
+          -513,
+          -16256,
+          15589,
+          -12673
+        ]
+      ],
+      "actual_output": [
+        -2644,
+        2650,
+        2794,
+        -3224,
+        4740,
+        13552,
+        -605,
+        -15367,
+        14762,
+        -12100,
+        1940,
+        -14772,
+        -1016,
+        4108,
+        -15532,
+        -233,
+        137,
+        254,
+        -271,
+        327,
+        14327,
+        -513,
+        -16256,
+        15589,
+        -12673
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "random_19_seed_20261221",
+      "M": 1,
+      "K": 2,
+      "N": 4,
+      "seed": 20261221,
+      "stall_seed": 1801405199,
+      "predicted_cycles": 40,
+      "observed_cycles": 40,
+      "difference": 0,
+      "predicted_state_cycles": {
+        "LOAD": 22,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 8
+      },
+      "observed_state_cycles": {
+        "LOAD": 22,
+        "EXECUTE": 7,
+        "DRAIN": 3,
+        "WRITEBACK": 8
+      },
+      "predicted_input_stalls": [
+        {
+          "s_A": 5,
+          "s_B": 6
+        }
+      ],
+      "observed_input_stalls": [
+        {
+          "s_A": 5,
+          "s_B": 6
+        }
+      ],
+      "predicted_output_backpressure": [
+        3
+      ],
+      "observed_output_backpressure": [
+        3
+      ],
+      "final_output_handshake_cycle": 40,
+      "done_visible_cycle": 40,
+      "done_immediately_after_final_handshake": true,
+      "done_exactly_one_cycle": true,
+      "exact_outputs_checked": 4,
+      "arithmetic_status": "PASS",
+      "protocol_status": "PASS",
+      "timing_status": "PASS",
+      "arithmetic_errors": [],
+      "protocol_errors": [],
+      "timing_errors": [],
+      "expected_output": [
+        [
+          -5473,
+          -52,
+          2166,
+          6019
+        ]
+      ],
+      "actual_output": [
+        -5473,
+        -52,
+        2166,
+        6019
+      ],
+      "status": "PASS"
+    }
+  ]
+}

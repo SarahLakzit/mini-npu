@@ -1,0 +1,20 @@
+Final preservation audit
+========================
+Baseline archive: mini-npu-step-08.zip
+Accepted Step 8 files checked: 105
+Byte-identical accepted files: 104/105
+Intentional final documentation changes: ['README.md']
+Missing accepted files: []
+Unexpected changed accepted files: []
+
+Protected categories include RTL, workloads, golden-model code and vectors,
+expected answers, comparison CSVs, verification/timing source, Step 1-8
+documentation, Makefile, and accepted Step 4-8 evidence.
+Only README.md differs, to report final Project 1 status.
+
+Step 9 raw retrieval remains outside the baseline comparison. Its accepted
+local verification record reports 897/897 manifest entries OK and zero
+mismatches. Seven selected physical evidence copies were separately
+SHA-256 matched to their raw sources before report generation.
+
+PRESERVATION AUDIT: PASS

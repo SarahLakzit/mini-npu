@@ -1,0 +1,3678 @@
+[
+  {
+    "name": "one_tile_full_4x4x4",
+    "M": 4,
+    "K": 4,
+    "N": 4,
+    "seed": 1092519083,
+    "stall_seed": null,
+    "a": [
+      [
+        -55,
+        0,
+        127,
+        -128
+      ],
+      [
+        -128,
+        42,
+        103,
+        -74
+      ],
+      [
+        0,
+        -72,
+        20,
+        95
+      ],
+      [
+        -128,
+        88,
+        -87,
+        -88
+      ]
+    ],
+    "b": [
+      [
+        34,
+        -124,
+        -1,
+        -60
+      ],
+      [
+        -12,
+        0,
+        -128,
+        127
+      ],
+      [
+        -19,
+        127,
+        127,
+        0
+      ],
+      [
+        0,
+        -8,
+        -128,
+        1
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [],
+        "b": []
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 43,
+    "effective_input_stalls": [
+      {
+        "s_A": 0,
+        "s_B": 0,
+        "added_cycles": 0
+      }
+    ],
+    "output_backpressure_per_tile": [
+      0
+    ]
+  },
+  {
+    "name": "one_tile_padded_1x1x1",
+    "M": 1,
+    "K": 1,
+    "N": 1,
+    "seed": 1373804136,
+    "stall_seed": null,
+    "a": [
+      [
+        -36
+      ]
+    ],
+    "b": [
+      [
+        -13
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [],
+        "b": []
+      }
+    ],
+    "output_stall_lengths": [
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 28,
+    "effective_input_stalls": [
+      {
+        "s_A": 0,
+        "s_B": 0,
+        "added_cycles": 0
+      }
+    ],
+    "output_backpressure_per_tile": [
+      0
+    ]
+  },
+  {
+    "name": "two_k_tiles_k5",
+    "M": 2,
+    "K": 5,
+    "N": 3,
+    "seed": 4099570507,
+    "stall_seed": null,
+    "a": [
+      [
+        99,
+        33,
+        -22,
+        78,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -128,
+        61,
+        -61
+      ]
+    ],
+    "b": [
+      [
+        -128,
+        -1,
+        44
+      ],
+      [
+        -46,
+        35,
+        -21
+      ],
+      [
+        96,
+        -127,
+        127
+      ],
+      [
+        1,
+        127,
+        127
+      ],
+      [
+        -60,
+        112,
+        -1
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [],
+        "b": []
+      },
+      {
+        "a": [],
+        "b": []
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 59,
+    "effective_input_stalls": [
+      {
+        "s_A": 0,
+        "s_B": 0,
+        "added_cycles": 0
+      },
+      {
+        "s_A": 0,
+        "s_B": 0,
+        "added_cycles": 0
+      }
+    ],
+    "output_backpressure_per_tile": [
+      0
+    ]
+  },
+  {
+    "name": "multiple_m_n_8x4x8",
+    "M": 8,
+    "K": 4,
+    "N": 8,
+    "seed": 15759868,
+    "stall_seed": null,
+    "a": [
+      [
+        1,
+        -35,
+        -1,
+        -1
+      ],
+      [
+        -66,
+        127,
+        86,
+        -3
+      ],
+      [
+        32,
+        17,
+        66,
+        -1
+      ],
+      [
+        48,
+        0,
+        67,
+        -1
+      ],
+      [
+        72,
+        -95,
+        24,
+        -85
+      ],
+      [
+        -121,
+        -1,
+        0,
+        20
+      ],
+      [
+        127,
+        -49,
+        -2,
+        30
+      ],
+      [
+        127,
+        1,
+        -128,
+        127
+      ]
+    ],
+    "b": [
+      [
+        -127,
+        61,
+        0,
+        -45,
+        15,
+        8,
+        -58,
+        1
+      ],
+      [
+        -1,
+        57,
+        -1,
+        1,
+        62,
+        0,
+        1,
+        66
+      ],
+      [
+        70,
+        0,
+        -99,
+        -128,
+        -1,
+        -1,
+        -128,
+        -103
+      ],
+      [
+        -75,
+        -128,
+        123,
+        -51,
+        64,
+        120,
+        -103,
+        96
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [],
+        "b": []
+      },
+      {
+        "a": [],
+        "b": []
+      },
+      {
+        "a": [],
+        "b": []
+      },
+      {
+        "a": [],
+        "b": []
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 172,
+    "effective_input_stalls": [
+      {
+        "s_A": 0,
+        "s_B": 0,
+        "added_cycles": 0
+      },
+      {
+        "s_A": 0,
+        "s_B": 0,
+        "added_cycles": 0
+      },
+      {
+        "s_A": 0,
+        "s_B": 0,
+        "added_cycles": 0
+      },
+      {
+        "s_A": 0,
+        "s_B": 0,
+        "added_cycles": 0
+      }
+    ],
+    "output_backpressure_per_tile": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "combined_edges_5x5x5",
+    "M": 5,
+    "K": 5,
+    "N": 5,
+    "seed": 366651872,
+    "stall_seed": null,
+    "a": [
+      [
+        -109,
+        127,
+        -123,
+        -128,
+        -104
+      ],
+      [
+        -1,
+        -117,
+        118,
+        -60,
+        14
+      ],
+      [
+        -128,
+        -45,
+        1,
+        127,
+        47
+      ],
+      [
+        1,
+        127,
+        127,
+        1,
+        0
+      ],
+      [
+        -126,
+        -11,
+        127,
+        -128,
+        48
+      ]
+    ],
+    "b": [
+      [
+        125,
+        -1,
+        -68,
+        0,
+        74
+      ],
+      [
+        -30,
+        -128,
+        76,
+        -115,
+        127
+      ],
+      [
+        0,
+        -25,
+        -17,
+        -25,
+        127
+      ],
+      [
+        -1,
+        -102,
+        27,
+        1,
+        0
+      ],
+      [
+        95,
+        -1,
+        98,
+        78,
+        -50
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [],
+        "b": []
+      },
+      {
+        "a": [],
+        "b": []
+      },
+      {
+        "a": [],
+        "b": []
+      },
+      {
+        "a": [],
+        "b": []
+      },
+      {
+        "a": [],
+        "b": []
+      },
+      {
+        "a": [],
+        "b": []
+      },
+      {
+        "a": [],
+        "b": []
+      },
+      {
+        "a": [],
+        "b": []
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 237,
+    "effective_input_stalls": [
+      {
+        "s_A": 0,
+        "s_B": 0,
+        "added_cycles": 0
+      },
+      {
+        "s_A": 0,
+        "s_B": 0,
+        "added_cycles": 0
+      },
+      {
+        "s_A": 0,
+        "s_B": 0,
+        "added_cycles": 0
+      },
+      {
+        "s_A": 0,
+        "s_B": 0,
+        "added_cycles": 0
+      },
+      {
+        "s_A": 0,
+        "s_B": 0,
+        "added_cycles": 0
+      },
+      {
+        "s_A": 0,
+        "s_B": 0,
+        "added_cycles": 0
+      },
+      {
+        "s_A": 0,
+        "s_B": 0,
+        "added_cycles": 0
+      },
+      {
+        "s_A": 0,
+        "s_B": 0,
+        "added_cycles": 0
+      }
+    ],
+    "output_backpressure_per_tile": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "a_only_valid_gaps",
+    "M": 4,
+    "K": 4,
+    "N": 4,
+    "seed": 2809317418,
+    "stall_seed": null,
+    "a": [
+      [
+        0,
+        -1,
+        127,
+        -36
+      ],
+      [
+        0,
+        53,
+        -56,
+        -17
+      ],
+      [
+        -119,
+        -117,
+        0,
+        127
+      ],
+      [
+        55,
+        38,
+        -77,
+        25
+      ]
+    ],
+    "b": [
+      [
+        67,
+        -128,
+        -122,
+        0
+      ],
+      [
+        127,
+        1,
+        -88,
+        1
+      ],
+      [
+        5,
+        50,
+        -1,
+        62
+      ],
+      [
+        119,
+        53,
+        -46,
+        0
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          2,
+          5,
+          9
+        ],
+        "b": []
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 46,
+    "effective_input_stalls": [
+      {
+        "s_A": 3,
+        "s_B": 0,
+        "added_cycles": 3
+      }
+    ],
+    "output_backpressure_per_tile": [
+      0
+    ]
+  },
+  {
+    "name": "b_only_valid_gaps",
+    "M": 4,
+    "K": 4,
+    "N": 4,
+    "seed": 4039344849,
+    "stall_seed": null,
+    "a": [
+      [
+        -92,
+        -1,
+        47,
+        72
+      ],
+      [
+        -1,
+        -96,
+        127,
+        -128
+      ],
+      [
+        -51,
+        85,
+        -115,
+        -86
+      ],
+      [
+        98,
+        1,
+        -51,
+        -118
+      ]
+    ],
+    "b": [
+      [
+        0,
+        -40,
+        0,
+        93
+      ],
+      [
+        53,
+        -11,
+        -1,
+        73
+      ],
+      [
+        78,
+        1,
+        -128,
+        -128
+      ],
+      [
+        111,
+        127,
+        -41,
+        1
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [],
+        "b": [
+          1,
+          4,
+          8,
+          11,
+          14
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 48,
+    "effective_input_stalls": [
+      {
+        "s_A": 0,
+        "s_B": 5,
+        "added_cycles": 5
+      }
+    ],
+    "output_backpressure_per_tile": [
+      0
+    ]
+  },
+  {
+    "name": "independent_ab_valid_gaps",
+    "M": 4,
+    "K": 4,
+    "N": 4,
+    "seed": 3381112306,
+    "stall_seed": null,
+    "a": [
+      [
+        0,
+        -85,
+        0,
+        0
+      ],
+      [
+        37,
+        89,
+        -9,
+        -39
+      ],
+      [
+        -1,
+        -98,
+        7,
+        -1
+      ],
+      [
+        -11,
+        1,
+        56,
+        78
+      ]
+    ],
+    "b": [
+      [
+        76,
+        96,
+        127,
+        -121
+      ],
+      [
+        -1,
+        -1,
+        2,
+        -12
+      ],
+      [
+        127,
+        89,
+        99,
+        -1
+      ],
+      [
+        -128,
+        0,
+        -2,
+        -28
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          2,
+          5,
+          9
+        ],
+        "b": [
+          1,
+          4,
+          8,
+          11,
+          14
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 48,
+    "effective_input_stalls": [
+      {
+        "s_A": 3,
+        "s_B": 5,
+        "added_cycles": 5
+      }
+    ],
+    "output_backpressure_per_tile": [
+      0
+    ]
+  },
+  {
+    "name": "multi_k_independent_stalls",
+    "M": 2,
+    "K": 5,
+    "N": 3,
+    "seed": 1561367317,
+    "stall_seed": null,
+    "a": [
+      [
+        116,
+        0,
+        -1,
+        -34,
+        40
+      ],
+      [
+        1,
+        -23,
+        107,
+        88,
+        -102
+      ]
+    ],
+    "b": [
+      [
+        -116,
+        0,
+        127
+      ],
+      [
+        -7,
+        9,
+        0
+      ],
+      [
+        54,
+        1,
+        127
+      ],
+      [
+        56,
+        26,
+        -1
+      ],
+      [
+        -1,
+        -41,
+        -11
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          2,
+          5,
+          9
+        ],
+        "b": [
+          1,
+          4,
+          8,
+          11,
+          14
+        ]
+      },
+      {
+        "a": [
+          3,
+          7
+        ],
+        "b": []
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 66,
+    "effective_input_stalls": [
+      {
+        "s_A": 3,
+        "s_B": 5,
+        "added_cycles": 5
+      },
+      {
+        "s_A": 2,
+        "s_B": 0,
+        "added_cycles": 2
+      }
+    ],
+    "output_backpressure_per_tile": [
+      0
+    ]
+  },
+  {
+    "name": "first_and_last_output_stalls",
+    "M": 4,
+    "K": 4,
+    "N": 4,
+    "seed": 2913647431,
+    "stall_seed": null,
+    "a": [
+      [
+        79,
+        -93,
+        -119,
+        106
+      ],
+      [
+        -128,
+        -3,
+        -102,
+        -121
+      ],
+      [
+        94,
+        -128,
+        95,
+        0
+      ],
+      [
+        120,
+        -114,
+        0,
+        0
+      ]
+    ],
+    "b": [
+      [
+        -18,
+        -1,
+        43,
+        -72
+      ],
+      [
+        22,
+        -87,
+        44,
+        44
+      ],
+      [
+        1,
+        127,
+        -96,
+        1
+      ],
+      [
+        1,
+        -90,
+        71,
+        114
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [],
+        "b": []
+      }
+    ],
+    "output_stall_lengths": [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 48,
+    "effective_input_stalls": [
+      {
+        "s_A": 0,
+        "s_B": 0,
+        "added_cycles": 0
+      }
+    ],
+    "output_backpressure_per_tile": [
+      5
+    ]
+  },
+  {
+    "name": "short_long_output_stalls",
+    "M": 3,
+    "K": 2,
+    "N": 4,
+    "seed": 4134174276,
+    "stall_seed": null,
+    "a": [
+      [
+        127,
+        -6
+      ],
+      [
+        -124,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "b": [
+      [
+        -121,
+        0,
+        -124,
+        1
+      ],
+      [
+        -46,
+        56,
+        -1,
+        -58
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [],
+        "b": []
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      1,
+      3,
+      12,
+      0,
+      1,
+      3,
+      12,
+      0,
+      1,
+      3,
+      12
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 87,
+    "effective_input_stalls": [
+      {
+        "s_A": 0,
+        "s_B": 0,
+        "added_cycles": 0
+      }
+    ],
+    "output_backpressure_per_tile": [
+      48
+    ]
+  },
+  {
+    "name": "ready_low_before_valid",
+    "M": 4,
+    "K": 4,
+    "N": 4,
+    "seed": 1747116821,
+    "stall_seed": null,
+    "a": [
+      [
+        38,
+        82,
+        -128,
+        -70
+      ],
+      [
+        -1,
+        43,
+        1,
+        -52
+      ],
+      [
+        -81,
+        -62,
+        -102,
+        1
+      ],
+      [
+        101,
+        47,
+        -128,
+        106
+      ]
+    ],
+    "b": [
+      [
+        1,
+        -107,
+        0,
+        21
+      ],
+      [
+        0,
+        -23,
+        -108,
+        -97
+      ],
+      [
+        1,
+        68,
+        -128,
+        -1
+      ],
+      [
+        0,
+        -107,
+        -1,
+        3
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [],
+        "b": []
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ready_low_until_first_valid": true,
+    "predicted_operation_cycles_after_start": 43,
+    "effective_input_stalls": [
+      {
+        "s_A": 0,
+        "s_B": 0,
+        "added_cycles": 0
+      }
+    ],
+    "output_backpressure_per_tile": [
+      0
+    ]
+  },
+  {
+    "name": "random_00_seed_20261202",
+    "M": 2,
+    "K": 5,
+    "N": 1,
+    "seed": 20261202,
+    "stall_seed": 1801405240,
+    "a": [
+      [
+        -61,
+        -7,
+        -124,
+        -1,
+        0
+      ],
+      [
+        -49,
+        -128,
+        30,
+        62,
+        -14
+      ]
+    ],
+    "b": [
+      [
+        20
+      ],
+      [
+        68
+      ],
+      [
+        -59
+      ],
+      [
+        127
+      ],
+      [
+        0
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          2,
+          7,
+          8
+        ],
+        "b": [
+          0,
+          2,
+          4,
+          11,
+          16,
+          18,
+          21
+        ]
+      },
+      {
+        "a": [
+          5,
+          6,
+          10,
+          12,
+          14,
+          16,
+          20,
+          21,
+          23,
+          24
+        ],
+        "b": [
+          2,
+          5,
+          8,
+          13,
+          14,
+          15,
+          18,
+          19,
+          20,
+          23,
+          24
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 73,
+    "effective_input_stalls": [
+      {
+        "s_A": 3,
+        "s_B": 7,
+        "added_cycles": 7
+      },
+      {
+        "s_A": 10,
+        "s_B": 11,
+        "added_cycles": 11
+      }
+    ],
+    "output_backpressure_per_tile": [
+      0
+    ]
+  },
+  {
+    "name": "random_01_seed_20261203",
+    "M": 2,
+    "K": 1,
+    "N": 2,
+    "seed": 20261203,
+    "stall_seed": 1801405241,
+    "a": [
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "b": [
+      [
+        -128,
+        89
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          1,
+          2,
+          9,
+          13,
+          18
+        ],
+        "b": [
+          0,
+          8,
+          9,
+          10,
+          12,
+          20
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      0,
+      12,
+      4
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 53,
+    "effective_input_stalls": [
+      {
+        "s_A": 5,
+        "s_B": 6,
+        "added_cycles": 6
+      }
+    ],
+    "output_backpressure_per_tile": [
+      16
+    ]
+  },
+  {
+    "name": "random_02_seed_20261204",
+    "M": 4,
+    "K": 1,
+    "N": 3,
+    "seed": 20261204,
+    "stall_seed": 1801405246,
+    "a": [
+      [
+        127
+      ],
+      [
+        -1
+      ],
+      [
+        -24
+      ],
+      [
+        -1
+      ]
+    ],
+    "b": [
+      [
+        -118,
+        -128,
+        62
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          0,
+          5,
+          8,
+          9,
+          11,
+          13,
+          16,
+          19,
+          21
+        ],
+        "b": [
+          8,
+          14,
+          15,
+          18,
+          19
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      12,
+      2,
+      0,
+      4,
+      0,
+      0,
+      4,
+      0,
+      2,
+      2,
+      0,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 74,
+    "effective_input_stalls": [
+      {
+        "s_A": 9,
+        "s_B": 5,
+        "added_cycles": 9
+      }
+    ],
+    "output_backpressure_per_tile": [
+      26
+    ]
+  },
+  {
+    "name": "random_03_seed_20261205",
+    "M": 1,
+    "K": 7,
+    "N": 5,
+    "seed": 20261205,
+    "stall_seed": 1801405247,
+    "a": [
+      [
+        1,
+        -34,
+        -1,
+        -90,
+        5,
+        -128,
+        72
+      ]
+    ],
+    "b": [
+      [
+        42,
+        46,
+        127,
+        38,
+        -31
+      ],
+      [
+        67,
+        118,
+        -123,
+        38,
+        104
+      ],
+      [
+        -128,
+        1,
+        127,
+        -128,
+        62
+      ],
+      [
+        1,
+        11,
+        -14,
+        -7,
+        -60
+      ],
+      [
+        113,
+        -1,
+        -48,
+        0,
+        -121
+      ],
+      [
+        15,
+        0,
+        -1,
+        -11,
+        -45
+      ],
+      [
+        85,
+        -1,
+        -1,
+        -109,
+        -42
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          4,
+          16
+        ],
+        "b": [
+          15
+        ]
+      },
+      {
+        "a": [
+          1,
+          2,
+          4,
+          7,
+          10,
+          17
+        ],
+        "b": [
+          0,
+          4,
+          6,
+          13,
+          19
+        ]
+      },
+      {
+        "a": [
+          4,
+          8,
+          9
+        ],
+        "b": [
+          3,
+          5,
+          15,
+          16,
+          19
+        ]
+      },
+      {
+        "a": [
+          3,
+          6,
+          9,
+          17
+        ],
+        "b": [
+          1,
+          4,
+          10
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      0,
+      0,
+      3,
+      1
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 132,
+    "effective_input_stalls": [
+      {
+        "s_A": 2,
+        "s_B": 1,
+        "added_cycles": 2
+      },
+      {
+        "s_A": 6,
+        "s_B": 5,
+        "added_cycles": 6
+      },
+      {
+        "s_A": 3,
+        "s_B": 5,
+        "added_cycles": 5
+      },
+      {
+        "s_A": 4,
+        "s_B": 3,
+        "added_cycles": 4
+      }
+    ],
+    "output_backpressure_per_tile": [
+      3,
+      1
+    ]
+  },
+  {
+    "name": "random_04_seed_20261206",
+    "M": 5,
+    "K": 2,
+    "N": 3,
+    "seed": 20261206,
+    "stall_seed": 1801405244,
+    "a": [
+      [
+        34,
+        50
+      ],
+      [
+        -3,
+        0
+      ],
+      [
+        1,
+        -51
+      ],
+      [
+        30,
+        -24
+      ],
+      [
+        -44,
+        0
+      ]
+    ],
+    "b": [
+      [
+        0,
+        118,
+        -11
+      ],
+      [
+        8,
+        -28,
+        -91
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          1,
+          2,
+          4,
+          5,
+          11,
+          15
+        ],
+        "b": [
+          2,
+          3,
+          4,
+          7,
+          15,
+          16,
+          18,
+          19
+        ]
+      },
+      {
+        "a": [
+          10,
+          13,
+          15
+        ],
+        "b": [
+          5
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      12,
+      4,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      3,
+      1,
+      0,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 104,
+    "effective_input_stalls": [
+      {
+        "s_A": 6,
+        "s_B": 8,
+        "added_cycles": 8
+      },
+      {
+        "s_A": 3,
+        "s_B": 1,
+        "added_cycles": 3
+      }
+    ],
+    "output_backpressure_per_tile": [
+      23,
+      1
+    ]
+  },
+  {
+    "name": "random_05_seed_20261207",
+    "M": 2,
+    "K": 2,
+    "N": 2,
+    "seed": 20261207,
+    "stall_seed": 1801405245,
+    "a": [
+      [
+        0,
+        -128
+      ],
+      [
+        -1,
+        35
+      ]
+    ],
+    "b": [
+      [
+        -53,
+        -12
+      ],
+      [
+        127,
+        -64
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          1,
+          2,
+          8,
+          9
+        ],
+        "b": [
+          6,
+          7,
+          10,
+          15
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      1,
+      4,
+      2,
+      2
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 44,
+    "effective_input_stalls": [
+      {
+        "s_A": 4,
+        "s_B": 4,
+        "added_cycles": 4
+      }
+    ],
+    "output_backpressure_per_tile": [
+      9
+    ]
+  },
+  {
+    "name": "random_06_seed_20261208",
+    "M": 5,
+    "K": 3,
+    "N": 1,
+    "seed": 20261208,
+    "stall_seed": 1801405234,
+    "a": [
+      [
+        58,
+        -1,
+        7
+      ],
+      [
+        96,
+        72,
+        -128
+      ],
+      [
+        116,
+        0,
+        -128
+      ],
+      [
+        34,
+        -49,
+        -128
+      ],
+      [
+        127,
+        -32,
+        127
+      ]
+    ],
+    "b": [
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        81
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          15,
+          16
+        ],
+        "b": [
+          8,
+          12,
+          15
+        ]
+      },
+      {
+        "a": [
+          1,
+          3,
+          9,
+          12,
+          13,
+          19
+        ],
+        "b": [
+          0,
+          6,
+          7,
+          10,
+          11,
+          12,
+          14,
+          16,
+          18,
+          23
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      0,
+      0,
+      3,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 75,
+    "effective_input_stalls": [
+      {
+        "s_A": 2,
+        "s_B": 3,
+        "added_cycles": 3
+      },
+      {
+        "s_A": 6,
+        "s_B": 10,
+        "added_cycles": 10
+      }
+    ],
+    "output_backpressure_per_tile": [
+      3,
+      0
+    ]
+  },
+  {
+    "name": "random_07_seed_20261209",
+    "M": 3,
+    "K": 6,
+    "N": 4,
+    "seed": 20261209,
+    "stall_seed": 1801405235,
+    "a": [
+      [
+        13,
+        41,
+        -116,
+        -30,
+        -11,
+        -48
+      ],
+      [
+        127,
+        91,
+        -106,
+        -1,
+        0,
+        -6
+      ],
+      [
+        -51,
+        -71,
+        -20,
+        -128,
+        127,
+        -74
+      ]
+    ],
+    "b": [
+      [
+        -32,
+        -31,
+        -128,
+        -1
+      ],
+      [
+        -62,
+        -43,
+        126,
+        -128
+      ],
+      [
+        7,
+        -108,
+        -56,
+        0
+      ],
+      [
+        111,
+        -1,
+        -26,
+        1
+      ],
+      [
+        34,
+        0,
+        0,
+        127
+      ],
+      [
+        127,
+        -25,
+        -93,
+        71
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          14,
+          15
+        ],
+        "b": [
+          5,
+          7,
+          12,
+          15
+        ]
+      },
+      {
+        "a": [
+          0,
+          9,
+          10
+        ],
+        "b": [
+          0,
+          1,
+          7,
+          9,
+          10,
+          11,
+          12,
+          15,
+          16,
+          17,
+          20,
+          24
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      4,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 88,
+    "effective_input_stalls": [
+      {
+        "s_A": 2,
+        "s_B": 4,
+        "added_cycles": 4
+      },
+      {
+        "s_A": 3,
+        "s_B": 12,
+        "added_cycles": 12
+      }
+    ],
+    "output_backpressure_per_tile": [
+      7
+    ]
+  },
+  {
+    "name": "random_08_seed_20261210",
+    "M": 5,
+    "K": 5,
+    "N": 4,
+    "seed": 20261210,
+    "stall_seed": 1801405232,
+    "a": [
+      [
+        -53,
+        17,
+        0,
+        -62,
+        -44
+      ],
+      [
+        -99,
+        -96,
+        1,
+        1,
+        -125
+      ],
+      [
+        69,
+        0,
+        78,
+        51,
+        -14
+      ],
+      [
+        -69,
+        49,
+        127,
+        -120,
+        93
+      ],
+      [
+        -28,
+        127,
+        124,
+        1,
+        0
+      ]
+    ],
+    "b": [
+      [
+        1,
+        -128,
+        -22,
+        127
+      ],
+      [
+        -119,
+        -4,
+        127,
+        -56
+      ],
+      [
+        106,
+        -28,
+        0,
+        -17
+      ],
+      [
+        -119,
+        77,
+        37,
+        0
+      ],
+      [
+        22,
+        127,
+        -73,
+        73
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          2,
+          7,
+          8,
+          9,
+          18,
+          20
+        ],
+        "b": []
+      },
+      {
+        "a": [
+          3,
+          5,
+          7,
+          14,
+          17,
+          20
+        ],
+        "b": [
+          1,
+          2,
+          4,
+          5,
+          17
+        ]
+      },
+      {
+        "a": [
+          2,
+          3,
+          6,
+          8,
+          10,
+          11,
+          17
+        ],
+        "b": [
+          1,
+          3,
+          6,
+          14,
+          16
+        ]
+      },
+      {
+        "a": [
+          2,
+          7,
+          10,
+          16
+        ],
+        "b": [
+          10,
+          12,
+          15,
+          16,
+          19
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      0,
+      0,
+      2,
+      12,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      3,
+      1,
+      1,
+      4,
+      1
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 179,
+    "effective_input_stalls": [
+      {
+        "s_A": 6,
+        "s_B": 0,
+        "added_cycles": 6
+      },
+      {
+        "s_A": 6,
+        "s_B": 5,
+        "added_cycles": 6
+      },
+      {
+        "s_A": 7,
+        "s_B": 5,
+        "added_cycles": 7
+      },
+      {
+        "s_A": 4,
+        "s_B": 5,
+        "added_cycles": 5
+      }
+    ],
+    "output_backpressure_per_tile": [
+      22,
+      7
+    ]
+  },
+  {
+    "name": "random_09_seed_20261211",
+    "M": 4,
+    "K": 3,
+    "N": 1,
+    "seed": 20261211,
+    "stall_seed": 1801405233,
+    "a": [
+      [
+        1,
+        -64,
+        -20
+      ],
+      [
+        -23,
+        44,
+        -56
+      ],
+      [
+        -55,
+        -90,
+        0
+      ],
+      [
+        -104,
+        0,
+        -56
+      ]
+    ],
+    "b": [
+      [
+        -1
+      ],
+      [
+        1
+      ],
+      [
+        59
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          0,
+          2,
+          6,
+          12
+        ],
+        "b": [
+          0,
+          1,
+          10
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      1,
+      4,
+      0,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 40,
+    "effective_input_stalls": [
+      {
+        "s_A": 4,
+        "s_B": 3,
+        "added_cycles": 4
+      }
+    ],
+    "output_backpressure_per_tile": [
+      5
+    ]
+  },
+  {
+    "name": "random_10_seed_20261212",
+    "M": 3,
+    "K": 5,
+    "N": 3,
+    "seed": 20261212,
+    "stall_seed": 1801405238,
+    "a": [
+      [
+        127,
+        121,
+        -122,
+        0,
+        -10
+      ],
+      [
+        124,
+        64,
+        -128,
+        123,
+        8
+      ],
+      [
+        31,
+        -82,
+        -37,
+        1,
+        -63
+      ]
+    ],
+    "b": [
+      [
+        -6,
+        -128,
+        -128
+      ],
+      [
+        1,
+        5,
+        -109
+      ],
+      [
+        0,
+        1,
+        -27
+      ],
+      [
+        -128,
+        0,
+        13
+      ],
+      [
+        0,
+        61,
+        127
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          1,
+          3,
+          9,
+          11,
+          19
+        ],
+        "b": [
+          0,
+          2,
+          6,
+          16
+        ]
+      },
+      {
+        "a": [
+          1,
+          5,
+          7,
+          17
+        ],
+        "b": [
+          2,
+          8,
+          16
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      3,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 78,
+    "effective_input_stalls": [
+      {
+        "s_A": 5,
+        "s_B": 4,
+        "added_cycles": 5
+      },
+      {
+        "s_A": 4,
+        "s_B": 3,
+        "added_cycles": 4
+      }
+    ],
+    "output_backpressure_per_tile": [
+      7
+    ]
+  },
+  {
+    "name": "random_11_seed_20261213",
+    "M": 3,
+    "K": 6,
+    "N": 3,
+    "seed": 20261213,
+    "stall_seed": 1801405239,
+    "a": [
+      [
+        112,
+        109,
+        -67,
+        127,
+        -1,
+        -128
+      ],
+      [
+        -76,
+        -21,
+        -1,
+        -1,
+        -128,
+        85
+      ],
+      [
+        -128,
+        -128,
+        86,
+        -128,
+        -119,
+        72
+      ]
+    ],
+    "b": [
+      [
+        45,
+        4,
+        -48
+      ],
+      [
+        -128,
+        1,
+        -128
+      ],
+      [
+        -87,
+        -28,
+        1
+      ],
+      [
+        0,
+        -6,
+        69
+      ],
+      [
+        58,
+        7,
+        60
+      ],
+      [
+        53,
+        -128,
+        -1
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          0,
+          3,
+          8,
+          15
+        ],
+        "b": [
+          7,
+          13
+        ]
+      },
+      {
+        "a": [
+          1,
+          6,
+          15
+        ],
+        "b": [
+          1,
+          2,
+          5,
+          10,
+          11,
+          14,
+          16,
+          17,
+          21,
+          22,
+          25
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      3,
+      0,
+      0,
+      2,
+      0,
+      2,
+      12,
+      1,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 97,
+    "effective_input_stalls": [
+      {
+        "s_A": 4,
+        "s_B": 2,
+        "added_cycles": 4
+      },
+      {
+        "s_A": 3,
+        "s_B": 11,
+        "added_cycles": 11
+      }
+    ],
+    "output_backpressure_per_tile": [
+      20
+    ]
+  },
+  {
+    "name": "random_12_seed_20261214",
+    "M": 1,
+    "K": 5,
+    "N": 3,
+    "seed": 20261214,
+    "stall_seed": 1801405236,
+    "a": [
+      [
+        -128,
+        -128,
+        -1,
+        -1,
+        -128
+      ]
+    ],
+    "b": [
+      [
+        -1,
+        -111,
+        -34
+      ],
+      [
+        -41,
+        -128,
+        -97
+      ],
+      [
+        -18,
+        -72,
+        -1
+      ],
+      [
+        -33,
+        22,
+        0
+      ],
+      [
+        65,
+        -1,
+        127
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          11,
+          14
+        ],
+        "b": [
+          1,
+          3,
+          16,
+          18
+        ]
+      },
+      {
+        "a": [
+          5,
+          9,
+          14,
+          16
+        ],
+        "b": [
+          2,
+          7,
+          9,
+          11
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      0,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 64,
+    "effective_input_stalls": [
+      {
+        "s_A": 2,
+        "s_B": 4,
+        "added_cycles": 4
+      },
+      {
+        "s_A": 4,
+        "s_B": 4,
+        "added_cycles": 4
+      }
+    ],
+    "output_backpressure_per_tile": [
+      0
+    ]
+  },
+  {
+    "name": "random_13_seed_20261215",
+    "M": 3,
+    "K": 2,
+    "N": 4,
+    "seed": 20261215,
+    "stall_seed": 1801405237,
+    "a": [
+      [
+        -1,
+        -60
+      ],
+      [
+        -95,
+        -81
+      ],
+      [
+        -105,
+        -1
+      ]
+    ],
+    "b": [
+      [
+        82,
+        -52,
+        17,
+        -128
+      ],
+      [
+        -30,
+        1,
+        -54,
+        99
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          1,
+          3,
+          8,
+          12
+        ],
+        "b": [
+          0,
+          2,
+          3,
+          4,
+          11,
+          18,
+          19
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      1,
+      0,
+      0,
+      3,
+      0,
+      12,
+      4,
+      3,
+      0,
+      0,
+      3,
+      2
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 74,
+    "effective_input_stalls": [
+      {
+        "s_A": 4,
+        "s_B": 7,
+        "added_cycles": 7
+      }
+    ],
+    "output_backpressure_per_tile": [
+      28
+    ]
+  },
+  {
+    "name": "random_14_seed_20261216",
+    "M": 1,
+    "K": 8,
+    "N": 2,
+    "seed": 20261216,
+    "stall_seed": 1801405194,
+    "a": [
+      [
+        126,
+        -47,
+        -97,
+        -103,
+        29,
+        82,
+        32,
+        1
+      ]
+    ],
+    "b": [
+      [
+        -58,
+        48
+      ],
+      [
+        1,
+        85
+      ],
+      [
+        -128,
+        -18
+      ],
+      [
+        68,
+        -128
+      ],
+      [
+        -128,
+        -41
+      ],
+      [
+        0,
+        -128
+      ],
+      [
+        127,
+        99
+      ],
+      [
+        1,
+        -18
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          3,
+          8,
+          10,
+          11,
+          13,
+          17,
+          18,
+          19,
+          20,
+          23
+        ],
+        "b": [
+          1,
+          3,
+          5,
+          8,
+          9,
+          15,
+          21
+        ]
+      },
+      {
+        "a": [
+          0,
+          1,
+          5,
+          16,
+          17
+        ],
+        "b": [
+          4,
+          10,
+          13,
+          14,
+          15
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 70,
+    "effective_input_stalls": [
+      {
+        "s_A": 10,
+        "s_B": 7,
+        "added_cycles": 10
+      },
+      {
+        "s_A": 5,
+        "s_B": 5,
+        "added_cycles": 5
+      }
+    ],
+    "output_backpressure_per_tile": [
+      0
+    ]
+  },
+  {
+    "name": "random_15_seed_20261217",
+    "M": 1,
+    "K": 6,
+    "N": 4,
+    "seed": 20261217,
+    "stall_seed": 1801405195,
+    "a": [
+      [
+        19,
+        -128,
+        -108,
+        -93,
+        1,
+        11
+      ]
+    ],
+    "b": [
+      [
+        -8,
+        -71,
+        72,
+        0
+      ],
+      [
+        -31,
+        -1,
+        -77,
+        -112
+      ],
+      [
+        127,
+        -86,
+        77,
+        -128
+      ],
+      [
+        41,
+        64,
+        -102,
+        123
+      ],
+      [
+        -110,
+        79,
+        4,
+        4
+      ],
+      [
+        58,
+        -102,
+        0,
+        -93
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          2,
+          5,
+          7,
+          8,
+          9,
+          14,
+          15,
+          22,
+          23
+        ],
+        "b": [
+          1,
+          2,
+          10,
+          12,
+          14,
+          18
+        ]
+      },
+      {
+        "a": [
+          4,
+          5,
+          10,
+          12,
+          14,
+          19,
+          20
+        ],
+        "b": [
+          0
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      0,
+      12,
+      1
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 86,
+    "effective_input_stalls": [
+      {
+        "s_A": 9,
+        "s_B": 6,
+        "added_cycles": 9
+      },
+      {
+        "s_A": 7,
+        "s_B": 1,
+        "added_cycles": 7
+      }
+    ],
+    "output_backpressure_per_tile": [
+      13
+    ]
+  },
+  {
+    "name": "random_16_seed_20261218",
+    "M": 4,
+    "K": 1,
+    "N": 5,
+    "seed": 20261218,
+    "stall_seed": 1801405192,
+    "a": [
+      [
+        -128
+      ],
+      [
+        100
+      ],
+      [
+        -51
+      ],
+      [
+        1
+      ]
+    ],
+    "b": [
+      [
+        83,
+        -120,
+        0,
+        0,
+        109
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          2,
+          6,
+          9,
+          15
+        ],
+        "b": [
+          7,
+          9,
+          12,
+          15,
+          16,
+          18,
+          20,
+          22,
+          23,
+          24
+        ]
+      },
+      {
+        "a": [
+          0,
+          5,
+          7,
+          11,
+          19
+        ],
+        "b": [
+          0,
+          2,
+          5,
+          7
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      4,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 101,
+    "effective_input_stalls": [
+      {
+        "s_A": 4,
+        "s_B": 10,
+        "added_cycles": 10
+      },
+      {
+        "s_A": 5,
+        "s_B": 4,
+        "added_cycles": 5
+      }
+    ],
+    "output_backpressure_per_tile": [
+      12,
+      0
+    ]
+  },
+  {
+    "name": "random_17_seed_20261219",
+    "M": 5,
+    "K": 6,
+    "N": 5,
+    "seed": 20261219,
+    "stall_seed": 1801405193,
+    "a": [
+      [
+        34,
+        -38,
+        1,
+        1,
+        -72,
+        -1
+      ],
+      [
+        1,
+        1,
+        29,
+        56,
+        -10,
+        113
+      ],
+      [
+        -128,
+        -126,
+        -73,
+        1,
+        -88,
+        11
+      ],
+      [
+        34,
+        56,
+        -124,
+        -128,
+        -128,
+        -93
+      ],
+      [
+        84,
+        1,
+        -128,
+        127,
+        12,
+        1
+      ]
+    ],
+    "b": [
+      [
+        80,
+        -128,
+        0,
+        -1,
+        60
+      ],
+      [
+        -2,
+        99,
+        29,
+        -128,
+        60
+      ],
+      [
+        -96,
+        92,
+        1,
+        118,
+        -26
+      ],
+      [
+        -2,
+        45,
+        -128,
+        -27,
+        45
+      ],
+      [
+        -127,
+        -90,
+        1,
+        -128,
+        -26
+      ],
+      [
+        124,
+        127,
+        -1,
+        0,
+        116
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          4,
+          5,
+          8,
+          13,
+          16,
+          17,
+          21
+        ],
+        "b": [
+          1,
+          2,
+          4,
+          12,
+          14,
+          18,
+          20
+        ]
+      },
+      {
+        "a": [
+          2,
+          3,
+          9,
+          16
+        ],
+        "b": [
+          0,
+          1,
+          7,
+          9,
+          14
+        ]
+      },
+      {
+        "a": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          12,
+          17,
+          20,
+          21,
+          25,
+          27
+        ],
+        "b": [
+          0,
+          2,
+          6,
+          8,
+          11,
+          13,
+          15,
+          22,
+          23
+        ]
+      },
+      {
+        "a": [
+          0
+        ],
+        "b": [
+          0,
+          4,
+          8,
+          11,
+          13,
+          15,
+          16,
+          21
+        ]
+      },
+      {
+        "a": [
+          1,
+          4,
+          6,
+          11,
+          12,
+          16,
+          19,
+          21
+        ],
+        "b": [
+          2,
+          5,
+          6,
+          7,
+          11,
+          12,
+          18
+        ]
+      },
+      {
+        "a": [
+          0,
+          1,
+          8,
+          18,
+          19
+        ],
+        "b": [
+          0,
+          1,
+          4,
+          6,
+          16,
+          17
+        ]
+      },
+      {
+        "a": [
+          9,
+          13,
+          15
+        ],
+        "b": [
+          10,
+          13,
+          14,
+          17
+        ]
+      },
+      {
+        "a": [
+          3,
+          4,
+          7,
+          8,
+          13,
+          15,
+          17,
+          18,
+          21,
+          23,
+          25,
+          26,
+          27
+        ],
+        "b": [
+          0,
+          2,
+          9,
+          12,
+          18,
+          19
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 309,
+    "effective_input_stalls": [
+      {
+        "s_A": 7,
+        "s_B": 7,
+        "added_cycles": 7
+      },
+      {
+        "s_A": 4,
+        "s_B": 5,
+        "added_cycles": 5
+      },
+      {
+        "s_A": 13,
+        "s_B": 9,
+        "added_cycles": 13
+      },
+      {
+        "s_A": 1,
+        "s_B": 8,
+        "added_cycles": 8
+      },
+      {
+        "s_A": 8,
+        "s_B": 7,
+        "added_cycles": 8
+      },
+      {
+        "s_A": 5,
+        "s_B": 6,
+        "added_cycles": 6
+      },
+      {
+        "s_A": 3,
+        "s_B": 4,
+        "added_cycles": 4
+      },
+      {
+        "s_A": 13,
+        "s_B": 6,
+        "added_cycles": 13
+      }
+    ],
+    "output_backpressure_per_tile": [
+      5,
+      0,
+      3,
+      0
+    ]
+  },
+  {
+    "name": "random_18_seed_20261220",
+    "M": 5,
+    "K": 2,
+    "N": 5,
+    "seed": 20261220,
+    "stall_seed": 1801405198,
+    "a": [
+      [
+        20,
+        22
+      ],
+      [
+        0,
+        -121
+      ],
+      [
+        -116,
+        -8
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        -128
+      ]
+    ],
+    "b": [
+      [
+        -9,
+        127,
+        0,
+        -27,
+        127
+      ],
+      [
+        -112,
+        5,
+        127,
+        -122,
+        100
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          3
+        ],
+        "b": [
+          1
+        ]
+      },
+      {
+        "a": [],
+        "b": [
+          6,
+          10,
+          13
+        ]
+      },
+      {
+        "a": [
+          10,
+          13
+        ],
+        "b": [
+          3,
+          5,
+          8,
+          9,
+          17
+        ]
+      },
+      {
+        "a": [
+          3,
+          8,
+          9,
+          13,
+          14,
+          18
+        ],
+        "b": [
+          14,
+          15
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      0,
+      0,
+      0,
+      12,
+      2,
+      0,
+      2,
+      0,
+      12,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      1,
+      0,
+      3,
+      2,
+      0,
+      0,
+      0,
+      12,
+      2
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 200,
+    "effective_input_stalls": [
+      {
+        "s_A": 1,
+        "s_B": 1,
+        "added_cycles": 1
+      },
+      {
+        "s_A": 0,
+        "s_B": 3,
+        "added_cycles": 3
+      },
+      {
+        "s_A": 2,
+        "s_B": 5,
+        "added_cycles": 5
+      },
+      {
+        "s_A": 6,
+        "s_B": 2,
+        "added_cycles": 6
+      }
+    ],
+    "output_backpressure_per_tile": [
+      32,
+      6,
+      12,
+      2
+    ]
+  },
+  {
+    "name": "random_19_seed_20261221",
+    "M": 1,
+    "K": 2,
+    "N": 4,
+    "seed": 20261221,
+    "stall_seed": 1801405199,
+    "a": [
+      [
+        -9,
+        -61
+      ]
+    ],
+    "b": [
+      [
+        -29,
+        -1,
+        -17,
+        -52
+      ],
+      [
+        94,
+        1,
+        -33,
+        -91
+      ]
+    ],
+    "input_valid_low": [
+      {
+        "a": [
+          2,
+          5,
+          13,
+          15,
+          16
+        ],
+        "b": [
+          0,
+          8,
+          12,
+          16,
+          19,
+          20
+        ]
+      }
+    ],
+    "output_stall_lengths": [
+      0,
+      2,
+      1,
+      0
+    ],
+    "ready_low_until_first_valid": false,
+    "predicted_operation_cycles_after_start": 40,
+    "effective_input_stalls": [
+      {
+        "s_A": 5,
+        "s_B": 6,
+        "added_cycles": 6
+      }
+    ],
+    "output_backpressure_per_tile": [
+      3
+    ]
+  }
+]

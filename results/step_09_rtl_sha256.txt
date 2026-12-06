@@ -1,0 +1,3 @@
+8d9c6e2e4685fdea3afe8e5a68545c516bf013edf3bb7a55d4d195511cf7515a  mini-npu/rtl/mac_pe.sv
+0493df602f99f0ca78aa5e8cd915aaca4b4263bc428e8d2f4551fa8afe08a76e  mini-npu/rtl/systolic_array.sv
+17fe34a52797c9b31db16fcfa6b8179289a23f914820bc37cd9b8bafe803f2b2  mini-npu/rtl/mini_npu_top.sv

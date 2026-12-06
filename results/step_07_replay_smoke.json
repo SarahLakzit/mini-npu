@@ -1,0 +1,29 @@
+{
+  "kind": "timing_case",
+  "name": "one_tile_full_4x4x4_replay_smoke",
+  "case": {
+    "name": "one_tile_full_4x4x4",
+    "M": 4,
+    "K": 4,
+    "N": 4,
+    "seed": 1092519083,
+    "stall_seed": null,
+    "a": [
+      [-55, 0, 127, -128],
+      [-128, 42, 103, -74],
+      [0, -72, 20, 95],
+      [-128, 88, -87, -88]
+    ],
+    "b": [
+      [34, -124, -1, -60],
+      [-12, 0, -128, 127],
+      [-19, 127, 127, 0],
+      [0, -8, -128, 1]
+    ],
+    "input_valid_low": [
+      {"a": [], "b": []}
+    ],
+    "output_stall_lengths": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "ready_low_until_first_valid": false
+  }
+}

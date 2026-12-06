@@ -1,0 +1,24 @@
+python3 -m unittest discover -s verification -p "test_*.py" -v
+test_empty_matrices (test_golden_model.GoldenModelTests.test_empty_matrices) ... ok
+test_every_saved_vector (test_golden_model.GoldenModelTests.test_every_saved_vector) ... ok
+test_exact_large_integer_arithmetic (test_golden_model.GoldenModelTests.test_exact_large_integer_arithmetic) ... ok
+test_fixed_operator_metadata (test_golden_model.GoldenModelTests.test_fixed_operator_metadata) ... ok
+test_full_accumulation_across_k (test_golden_model.GoldenModelTests.test_full_accumulation_across_k) ... ok
+test_full_operator_shape_checks_without_materialization (test_golden_model.GoldenModelTests.test_full_operator_shape_checks_without_materialization) ... ok
+test_incompatible_dimensions (test_golden_model.GoldenModelTests.test_incompatible_dimensions) ... ok
+test_matrix_orientation (test_golden_model.GoldenModelTests.test_matrix_orientation) ... ok
+test_non_integer_values_are_rejected (test_golden_model.GoldenModelTests.test_non_integer_values_are_rejected) ... ok
+test_operator_macs_equal_m_times_k_times_n (test_golden_model.GoldenModelTests.test_operator_macs_equal_m_times_k_times_n) ... ok
+test_qsa_fewer_complete_blocks (test_golden_model.GoldenModelTests.test_qsa_fewer_complete_blocks) ... ok
+test_qsa_full_budget_without_tail (test_golden_model.GoldenModelTests.test_qsa_full_budget_without_tail) ... ok
+test_qsa_invalid_bounds (test_golden_model.GoldenModelTests.test_qsa_invalid_bounds) ... ok
+test_qsa_non_integer_bounds (test_golden_model.GoldenModelTests.test_qsa_non_integer_bounds) ... ok
+test_qsa_tail_lengths (test_golden_model.GoldenModelTests.test_qsa_tail_lengths) ... ok
+test_qsa_zero_boundary (test_golden_model.GoldenModelTests.test_qsa_zero_boundary) ... ok
+test_ragged_matrices (test_golden_model.GoldenModelTests.test_ragged_matrices) ... ok
+test_vector_inventory (test_golden_model.GoldenModelTests.test_vector_inventory) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.003s
+
+OK

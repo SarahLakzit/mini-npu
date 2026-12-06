@@ -1,0 +1,18 @@
+python3 -m unittest discover -s comparison -p "test_architecture_model.py" -v
+test_baseline_tile_counts_and_passes (test_architecture_model.ArchitectureModelTests.test_baseline_tile_counts_and_passes) ... ok
+test_ceil_div_validation (test_architecture_model.ArchitectureModelTests.test_ceil_div_validation) ... ok
+test_csv_output_is_deterministic_and_complete (test_architecture_model.ArchitectureModelTests.test_csv_output_is_deterministic_and_complete) ... ok
+test_decode_structural_ratio_drops_with_array_rows (test_architecture_model.ArchitectureModelTests.test_decode_structural_ratio_drops_with_array_rows) ... ok
+test_dot_product_decode_analysis (test_architecture_model.ArchitectureModelTests.test_dot_product_decode_analysis) ... ok
+test_fixed_operator_dimensions_and_macs (test_architecture_model.ArchitectureModelTests.test_fixed_operator_dimensions_and_macs) ... ok
+test_known_data_movement_values (test_architecture_model.ArchitectureModelTests.test_known_data_movement_values) ... ok
+test_larger_arrays_and_deeper_k_have_expected_op1_effects (test_architecture_model.ArchitectureModelTests.test_larger_arrays_and_deeper_k_have_expected_op1_effects) ... ok
+test_listed_storage_values (test_architecture_model.ArchitectureModelTests.test_listed_storage_values) ... ok
+test_real_and_padded_macs_with_structural_ratio (test_architecture_model.ArchitectureModelTests.test_real_and_padded_macs_with_structural_ratio) ... ok
+test_tile_stream_data_movement_formulas (test_architecture_model.ArchitectureModelTests.test_tile_stream_data_movement_formulas) ... ok
+test_twelve_unique_configuration_operator_rows (test_architecture_model.ArchitectureModelTests.test_twelve_unique_configuration_operator_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.003s
+
+OK

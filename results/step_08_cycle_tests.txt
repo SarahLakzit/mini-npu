@@ -1,0 +1,17 @@
+test_configuration_phase_costs (test_cycle_estimates.CycleEstimateTests.test_configuration_phase_costs) ... ok
+test_csv_is_deterministic_and_committed_output_is_current (test_cycle_estimates.CycleEstimateTests.test_csv_is_deterministic_and_committed_output_is_current) ... ok
+test_evidence_categories_are_complete_and_unmerged (test_cycle_estimates.CycleEstimateTests.test_evidence_categories_are_complete_and_unmerged) ... ok
+test_fixed_operator_dimensions_and_real_mac_metadata (test_cycle_estimates.CycleEstimateTests.test_fixed_operator_dimensions_and_real_mac_metadata) ... ok
+test_generalized_baseline_matches_accepted_step7_observations (test_cycle_estimates.CycleEstimateTests.test_generalized_baseline_matches_accepted_step7_observations) ... ok
+test_independent_expanded_and_compact_formulas (test_cycle_estimates.CycleEstimateTests.test_independent_expanded_and_compact_formulas) ... ok
+test_known_full_shape_cycle_totals (test_cycle_estimates.CycleEstimateTests.test_known_full_shape_cycle_totals) ... ok
+test_no_dot_product_cycle_estimate_is_emitted (test_cycle_estimates.CycleEstimateTests.test_no_dot_product_cycle_estimate_is_emitted) ... ok
+test_no_observed_full_workload_or_unsupported_result_is_emitted (test_cycle_estimates.CycleEstimateTests.test_no_observed_full_workload_or_unsupported_result_is_emitted) ... ok
+test_positive_integer_validation (test_cycle_estimates.CycleEstimateTests.test_positive_integer_validation) ... ok
+test_twelve_rows_have_correct_tiles_copies_and_outputs (test_cycle_estimates.CycleEstimateTests.test_twelve_rows_have_correct_tiles_copies_and_outputs) ... ok
+test_unequal_streams_use_concurrent_maximum_not_sum (test_cycle_estimates.CycleEstimateTests.test_unequal_streams_use_concurrent_maximum_not_sum) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.004s
+
+OK
