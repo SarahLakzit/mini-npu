@@ -1,0 +1,19 @@
+{
+  "name": "full_k_accumulation",
+  "a": [
+    [1, 2, 3, 4]
+  ],
+  "b": [
+    [1],
+    [10],
+    [100],
+    [1000]
+  ],
+  "expected_output": [
+    [4321]
+  ],
+  "expected_calculations": [
+    "C[0][0] = 1*1 + 2*10 + 3*100 + 4*1000 = 4321",
+    "Stopping after K-1 products would incorrectly produce 321"
+  ]
+}
