@@ -1,0 +1,14 @@
+{
+  "DESIGN_NAME": "mini_npu_top",
+  "VERILOG_FILES": [
+    "dir::../rtl/mac_pe.sv",
+    "dir::../rtl/systolic_array.sv",
+    "dir::../rtl/mini_npu_top.sv"
+  ],
+  "PDK": "sky130A",
+  "STD_CELL_LIBRARY": "sky130_fd_sc_hd",
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 100,
+  "SYNTH_PARAMETERS": ["R=4", "C=4", "T_K=4"],
+  "USE_SLANG": true
+}
