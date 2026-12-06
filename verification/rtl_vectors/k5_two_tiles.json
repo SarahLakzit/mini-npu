@@ -1,0 +1,24 @@
+{
+  "name": "k5_two_tiles",
+  "a": [
+    [1, 2, 3, 4, 5],
+    [-1, 0, 1, -2, 2]
+  ],
+  "b": [
+    [1, 0, -1],
+    [2, 1, 0],
+    [0, -2, 1],
+    [1, 1, 1],
+    [-1, 2, 0]
+  ],
+  "expected_output": [
+    [4, 10, 6],
+    [-5, 0, 0]
+  ],
+  "expected_calculations": [
+    "After K tile 0, row 0 partial sums are [9, 0, 6].",
+    "After K tile 1, row 0 adds [-5, 10, 0], producing [4, 10, 6].",
+    "After K tile 0, row 1 partial sums are [-3, -4, 0].",
+    "After K tile 1, row 1 adds [-2, 4, 0], producing [-5, 0, 0]."
+  ]
+}

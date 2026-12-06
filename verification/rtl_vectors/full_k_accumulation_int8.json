@@ -1,0 +1,19 @@
+{
+  "name": "full_k_accumulation_int8",
+  "a": [
+    [1, 2, 3, 4]
+  ],
+  "b": [
+    [1],
+    [10],
+    [100],
+    [100]
+  ],
+  "expected_output": [
+    [721]
+  ],
+  "expected_calculations": [
+    "C[0][0] = 1*1 + 2*10 + 3*100 + 4*100 = 721",
+    "Stopping before the final product would incorrectly produce 321"
+  ]
+}
