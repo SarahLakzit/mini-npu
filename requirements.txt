@@ -1,0 +1,2 @@
+# No third-party Python packages are required for Step 1.
+# Future dependencies will be added only after explanation and permission.
