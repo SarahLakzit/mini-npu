@@ -1,0 +1,45 @@
+{
+  "kind": "arithmetic_matrix",
+  "name": "full_k_accumulation",
+  "dimensions": {
+    "M": 1,
+    "K": 4,
+    "N": 1
+  },
+  "seed": null,
+  "stall_seed": null,
+  "a": [
+    [
+      1,
+      2,
+      3,
+      4
+    ]
+  ],
+  "b": [
+    [
+      1
+    ],
+    [
+      10
+    ],
+    [
+      100
+    ],
+    [
+      1000
+    ]
+  ],
+  "expected": [
+    [
+      4321
+    ]
+  ],
+  "accepted_actual_row_major": [
+    [
+      225
+    ]
+  ],
+  "error": "mismatch at C[0][0]: expected 4321, actual 225",
+  "reproduction_command": ".venv/bin/python verification/run_rtl_verify.py --replay-file results/step_05_failures/full_k_accumulation.json"
+}
