@@ -1,5 +1,10 @@
 # Mini-NPU
 
+## 🎬 Demo Video
+
+▶ **Watch the 1-minute video intro (Chinese narration):** [YouTube — I built a real AI chip at home | Mini-NPU open-source project](https://youtu.be/kpxOvJ9uibw)
+
+
 A learning-scale, selected-calculation matrix accelerator: exact Python arithmetic → verified 4×4 SystemVerilog RTL → analytical architecture/timing models → an experimental SKY130 physical layout.
 
 **Our Mini-NPU will accelerate selected calculations derived from the Qwen3.8-Flash-Next architecture. It will not run or accelerate the complete model.**
